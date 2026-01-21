@@ -8,7 +8,10 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
+  --color-primary: #D37E59;
+  --color-secondary: #3B1E17;
+  --color-border-custom: #E0E0E0; /* Using border-custom to avoid conflict if border is reserved */
+  --font-sans: var(--font-work-sans), system-ui, sans-serif;
   --font-mono: var(--font-geist-mono);
 }
 
