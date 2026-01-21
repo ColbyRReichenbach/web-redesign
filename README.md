@@ -1,37 +1,57 @@
-# Zenoti Webstore Clone
+# Retreat by Massage Heights
 
-A functionally identical clone of the Massage Heights Zenoti Webstore, built with **Next.js (App Router)** and **Tailwind CSS**.
+### The New Standard in Modern Wellness
+A premium, "Quiet Luxury" reimagining of the Zenoti webstore. Designed for tranquility, engineered for performance.
 
-## Features
+---
 
-- **Atomic Component Design**: Reusable components (`ServiceCard`, `CategorySidebar`, `Header`) matching the original atomic structure.
-- **Dynamic Filtering**: Filter services by category and search term.
-- **Responsive Layout**: Works on Desktop and Mobile (using Tailwind's responsive prefixes).
-- **Pixel-Perfect Styling**: Uses extracted colors (`#D37E59`, `#3B1E17`) and fonts (`Work Sans`).
-- **Mock Data Layer**: Robust mock data structure that mirrors the Zenoti API response schema, allowing for easy drop-in replacement with real API calls.
+## 🕊️ The Vision
+Retreat by Massage Heights is a state-of-the-art digital experience that bridges the gap between high-touch therapy and high-tech recovery. Our "Quiet Luxury" redesign prioritizes sensory calm, minimal cognitive load, and effortless navigation.
 
-## Getting Started
+## ✨ Core Features
+- **Quiet Luxury Design System**: A bespoke aesthetic featuring a serene color palette (`#F5F5F1`), refined typography (Cormorant Garamond), and subtle micro-animations (GSAP & Framer Motion).
+- **Dual-Aesthetic Experience**: Seamlessly toggle between "Warm" (Touch Therapies) and "Cool" (Wellness Tech) environments.
+- **API-First Architecture**: Fully integrated with the Zenoti API schema. The app is "Drop-In Ready"—insert your API key to transition from high-fidelity mocks to live booking instantly.
+- **Intelligent Location Filtering**: Dynamic service availability and pricing based on real-world center capabilities.
+- **Static Resilience**: Fully optimized for static hosting (GitHub Pages) with a robust pre-rendering strategy.
 
-1.  **Install Dependencies**:
-    ```bash
-    npm install
-    ```
+## 🛠️ Technology Stack
+- **Framework**: Next.js 15+ (App Router)
+- **Styling**: Tailwind CSS 4
+- **Animations**: GSAP (ScrollTrigger) & Framer Motion
+- **Icons**: Lucide React
+- **Logic**: TypeScript
 
-2.  **Run Development Server**:
-    ```bash
-    npm run dev
-    ```
-    Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🚀 Getting Started
 
-3.  **Build for Production**:
-    ```bash
-    npm run build
-    npm start
-    ```
+### 1. Development
+```bash
+npm install
+npm run dev
+```
 
-## Project Structure
+### 2. Production Build (Static Export)
+The app is configured for static export to support environments like GitHub Pages.
+```bash
+npm run build
+# The 'out/' directory will contain the static deployment
+```
 
--   `src/components/atoms`: Basic building blocks (Buttons, Inputs, Badges).
--   `src/components/molecules`: Complex UI elements (ServiceCard).
--   `src/components/organisms`: Major sections (Header, Sidebar, ServiceList).
--   `src/lib/mockData.ts`: Centralized data source.
+### 3. Activating Real Data
+Navigate to `src/lib/zenoti.ts` and provide your credentials.
+```env
+NEXT_PUBLIC_ZENOTI_API_URL=https://api.zenoti.com/v1
+ZENOTI_API_KEY=your_key_here
+NEXT_PUBLIC_USE_MOCKS=false
+```
+
+---
+
+## 🏛️ Architecture
+- **`/src/app`**: Next.js App Router with separate Server/Client components for optimized static pre-rendering.
+- **`/src/data`**: Structured mock data reflecting real Zenoti API objects.
+- **`/src/components/pages`**: Dedicated page implementations to isolate client-side logic.
+- **`/src/context`**: Global state for Location, Cart, and Auth management.
+
+---
+*Elevating wellness through design.*
