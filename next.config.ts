@@ -6,7 +6,7 @@ const nextConfig: NextConfig = {
     unoptimized: true,
   },
   trailingSlash: true,
-  // basePath: '/your-repo-name', // Add this if deploying to /repo-name/
+  basePath: '/web-redesign',
 };
 
 export default nextConfig;
