@@ -1,4 +1,4 @@
-export interface Location {
+export interface RetreatLocation {
     id: string;
     slug: string;
     name: string;
@@ -22,7 +22,7 @@ export interface Location {
     availableServiceIds: string[]; // Explicit list of service IDs available at this location
 }
 
-export const mockLocations: Location[] = [
+export const mockLocations: RetreatLocation[] = [
     {
         id: "loc_1",
         slug: "morristown",

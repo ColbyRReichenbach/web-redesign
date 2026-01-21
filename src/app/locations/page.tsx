@@ -4,7 +4,7 @@ import React, { Suspense, useState, useMemo } from 'react';
 import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import { MapPin, Phone, ArrowRight, X, Search, Navigation } from 'lucide-react';
-import { mockLocations } from '@/data/mockLocations';
+import { mockLocations, RetreatLocation } from '@/data/mockLocations';
 import { services } from '@/data/services';
 import { Header } from '@/components/organisms/Header';
 import { Footer } from '@/components/organisms/Footer';
@@ -199,9 +199,18 @@ function LocatorContent() {
                                         {location.address.street}, {location.address.city}
                                     </p>
 
-                                    <div className="flex items-center justify-between text-[#BFA078]">
-                                        <span className="text-xs font-bold uppercase tracking-widest">View Details</span>
-                                        <ArrowRight className="w-4 h-4 transform group-hover:translate-x-1 transition-transform" />
+                                    <div className="flex flex-col gap-3">
+                                        <div className="flex items-center justify-between text-[#BFA078]">
+                                            <span className="text-xs font-bold uppercase tracking-widest">View Details</span>
+                                            <ArrowRight className="w-4 h-4 transform group-hover:translate-x-1 transition-transform" />
+                                        </div>
+                                        <Link
+                                            href={`/book/${location.zenoti_center_id}`}
+                                            className="w-full bg-[#2A2A2A] text-white py-3 rounded-full text-center text-xs font-bold uppercase tracking-widest hover:bg-black transition-colors"
+                                            onClick={(e) => e.stopPropagation()}
+                                        >
+                                            Book Now
+                                        </Link>
                                     </div>
                                 </div>
                             </Link>

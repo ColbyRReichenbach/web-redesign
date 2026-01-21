@@ -12,6 +12,36 @@ export interface Category {
     SubCategories?: SubCategory[];
 }
 
+// Enhanced Mock Data for Booking Engine
+
+export interface ServicePrice {
+    price: number;
+    duration: number;
+    salePrice?: number;
+}
+
+// Map CenterID -> ServiceID -> Price Details
+export const LOCATION_PRICING: Record<string, Record<string, ServicePrice>> = {
+    // "Bulverde Crossing" (Mock ID from previous context)
+    'dcd7f20e-c6ab-412b-827f-0d3fd3b49fc9': {
+        'massage-swedish': { price: 120, duration: 60, salePrice: 69.99 },
+        'massage-deep-tissue': { price: 130, duration: 60, salePrice: 79.99 },
+        'facial-essential': { price: 120, duration: 60 },
+        'tech-cryotherapy': { price: 45, duration: 15 },
+    },
+    // "Morristown" (Another mock location)
+    'morristown-id': {
+        'massage-swedish': { price: 140, duration: 60 }, // Higher market rate
+        'massage-deep-tissue': { price: 150, duration: 60 },
+    }
+};
+
+export const SERVICE_CATEGORIES = [
+    { id: 'massage', label: 'Massage Therapy', aesthetic: 'warm' },
+    { id: 'facial', label: 'Facial Therapy', aesthetic: 'warm' },
+    { id: 'tech', label: 'Wellness Tech', aesthetic: 'cool' },
+    { id: 'packages', label: 'Series packages', aesthetic: 'neutral' }, // Matches Zenoti structure
+];
 export interface Service {
     Id: string;
     Name: string;

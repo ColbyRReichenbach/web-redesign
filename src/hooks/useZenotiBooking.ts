@@ -91,7 +91,7 @@ export const useZenotiBooking = (serviceId: string | null, centerId: string) => 
         // Format time as HH:mm
         const timeStr = selectedSlot.date.toLocaleTimeString([], { hour12: false, hour: '2-digit', minute: '2-digit' });
 
-        return `https://massageheights.zenoti.com/webstoreNew/services/${centerId}?service=${serviceId}&date=${dateStr}&time=${timeStr}`;
+        return `/checkout?centerId=${centerId}&serviceId=${serviceId}&date=${dateStr}&time=${timeStr}`;
     }, [selectedSlot, serviceId, centerId]);
 
     return {

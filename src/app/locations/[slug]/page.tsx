@@ -7,14 +7,14 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { MapPin, Phone, Star, ArrowRight, Check, ChevronDown, ChevronUp } from 'lucide-react';
 import { services, Service, ServiceCategory } from '@/data/services';
 import ServiceModal from '@/components/molecules/ServiceModal';
-import { mockLocations } from '@/data/mockLocations';
+import { mockLocations, RetreatLocation } from '@/data/mockLocations';
 import { useZenotiAvailability } from '@/hooks/useZenotiAvailability';
 
 export default function LocationPage() {
     const params = useParams();
     const slug = params?.slug as string;
 
-    const location = mockLocations.find(loc => loc.slug === slug);
+    const location = mockLocations.find(loc => loc.slug === slug) as RetreatLocation;
     const { data: zenotiData, loading: zenotiLoading, error: zenotiError } = useZenotiAvailability(location?.zenoti_center_id || '');
     const [selectedService, setSelectedService] = useState<Service | null>(null);
 
@@ -87,9 +87,9 @@ export default function LocationPage() {
                         </div>
 
                         <div className="space-y-6">
-                            <ServiceCategoryGroup title="Massage Therapy" category="massage" onSelectService={setSelectedService} />
-                            <ServiceCategoryGroup title="Facial Therapy" category="facial" onSelectService={setSelectedService} />
-                            <ServiceCategoryGroup title="Wellness Tech" category="tech" onSelectService={setSelectedService} />
+                            <ServiceCategoryGroup title="Massage Therapy" category="massage" location={location} onSelectService={setSelectedService} />
+                            <ServiceCategoryGroup title="Facial Therapy" category="facial" location={location} onSelectService={setSelectedService} />
+                            <ServiceCategoryGroup title="Wellness Tech" category="tech" location={location} onSelectService={setSelectedService} />
                         </div>
                     </div>
                 </div>
@@ -100,9 +100,12 @@ export default function LocationPage() {
                         <h3 className="text-xl font-serif italic mb-2">Book Your Visit</h3>
                         <p className="text-white/60 text-sm mb-8">Select a time to disconnect.</p>
 
-                        <button className="w-full bg-[#BFA078] hover:bg-[#A88C66] text-white py-4 rounded-full font-bold mb-4 transition-colors">
+                        <Link
+                            href={`/book/${location?.zenoti_center_id}`}
+                            className="block w-full bg-[#BFA078] hover:bg-[#A88C66] text-white py-4 rounded-full font-bold mb-4 transition-colors text-center"
+                        >
                             Book Appointment
-                        </button>
+                        </Link>
                         <button className="w-full border border-white/20 hover:border-white/40 text-white py-4 rounded-full font-bold transition-colors">
                             Buy Gift Card
                         </button>
@@ -128,9 +131,10 @@ export default function LocationPage() {
     );
 }
 
-function ServiceCategoryGroup({ title, category, onSelectService }: {
+function ServiceCategoryGroup({ title, category, location, onSelectService }: {
     title: string,
     category: ServiceCategory,
+    location: RetreatLocation,
     onSelectService: (s: Service) => void
 }) {
     const categoryServices = services.filter(s => s.category === category);
@@ -142,14 +146,14 @@ function ServiceCategoryGroup({ title, category, onSelectService }: {
             </div>
             <div className="divide-y divide-[#E5E5E5]">
                 {categoryServices.map((service) => (
-                    <ServiceItem key={service.id} service={service} onSelect={() => onSelectService(service)} />
+                    <ServiceItem key={service.id} service={service} location={location} onSelect={() => onSelectService(service)} />
                 ))}
             </div>
         </div>
     );
 }
 
-function ServiceItem({ service, onSelect }: { service: Service, onSelect: () => void }) {
+function ServiceItem({ service, location, onSelect }: { service: Service, location: RetreatLocation, onSelect: () => void }) {
     const [isOpen, setIsOpen] = useState(false);
 
     return (
@@ -186,9 +190,12 @@ function ServiceItem({ service, onSelect }: { service: Service, onSelect: () => 
                                 >
                                     Learn More
                                 </button>
-                                <button className="text-xs font-bold uppercase tracking-widest text-[#4A4A4A] hover:underline">
+                                <Link
+                                    href={`/book/${location?.zenoti_center_id}?service=${service.id}`}
+                                    className="text-xs font-bold uppercase tracking-widest text-[#4A4A4A] hover:underline"
+                                >
                                     Book Now
-                                </button>
+                                </Link>
                             </div>
                         </div>
                     </motion.div>

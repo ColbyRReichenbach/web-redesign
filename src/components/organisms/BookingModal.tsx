@@ -119,7 +119,7 @@ export const BookingModal: React.FC<BookingModalProps> = ({ isOpen, onClose, ser
                         {/* Handoff Button (Mobile only shown here if needed, but usually sticky bottom) */}
                         <div className="hidden md:block">
                             <p className="text-white/40 text-xs text-center mb-4">
-                                You will be redirected to Zenoti for secure payment.
+                                Review and finalize your booking details in the next step.
                             </p>
                         </div>
                     </div>
