@@ -1,29 +1,63 @@
 @import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;1,300&family=Inter:ital,wght@0,300;0,400;1,300&display=swap');
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --gl-bg: #F5F5F1;
+  --gl-charcoal: #1C1C1C;
+  --gl-olive: #4A5D4E;
+  --gl-olive-light: #8A9A8C;
+  --gl-text: #2D2D2D;
+  --gl-accent: #BFA078;
+
+  --background: var(--gl-bg);
+  --foreground: var(--gl-text);
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --color-primary: #D37E59;
-  --color-secondary: #3B1E17;
-  --color-border-custom: #E0E0E0; /* Using border-custom to avoid conflict if border is reserved */
-  --font-sans: var(--font-work-sans), system-ui, sans-serif;
-  --font-mono: var(--font-geist-mono);
-}
+  --color-gl-bg: var(--gl-bg);
+  --color-gl-charcoal: var(--gl-charcoal);
+  --color-gl-olive: var(--gl-olive);
+  --color-gl-text: var(--gl-text);
+  --color-gl-accent: var(--gl-accent);
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Inter", sans-serif;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--gl-bg);
+  color: var(--gl-text);
+  font-family: "Inter", sans-serif;
+  font-weight: 300;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+.serif-font {
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 300;
+  color: var(--gl-charcoal);
+  letter-spacing: -0.01em;
+}
+
+/* Luxury Reveal Utilities */
+.luxury-reveal .stagger-item {
+  opacity: 0;
+}
+
+/* 0.5s Soft Glow Transition Overlay */
+#gl-transition-overlay {
+  position: fixed;
+  inset: 0;
+  background: var(--gl-bg);
+  z-index: 9999;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.5s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.gl-overlay-active {
+  opacity: 1 !important;
 }

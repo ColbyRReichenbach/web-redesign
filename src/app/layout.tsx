@@ -30,6 +30,7 @@ export const metadata: Metadata = {
 };
 
 import { Footer } from "@/components/organisms/Footer";
+import { QuietLuxuryLayout } from "@/components/templates/QuietLuxuryLayout";
 
 export default function RootLayout({
   children,
@@ -38,14 +39,14 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
+      <body className="antialiased">
         <LocationProvider>
           <CartProvider>
-            <Header /> {/* [NEW] Global Header */}
-            <CartDrawer />
-            {children}
+            <QuietLuxuryLayout>
+              <Header />
+              <CartDrawer />
+              {children}
+            </QuietLuxuryLayout>
             <Footer />
           </CartProvider>
         </LocationProvider>
