@@ -12,9 +12,10 @@ interface ServiceModalProps {
     service: Service | null;
     locationSlug?: string; // Optional: context for booking
     isAvailableAtLocation?: boolean;
+    onBook?: () => void;
 }
 
-export default function ServiceModal({ isOpen, onClose, service, locationSlug, isAvailableAtLocation = true }: ServiceModalProps) {
+export default function ServiceModal({ isOpen, onClose, service, locationSlug, isAvailableAtLocation = true, onBook }: ServiceModalProps) {
     if (!service) return null;
 
     const isTouch = service.aesthetic === 'warm';
@@ -40,7 +41,7 @@ export default function ServiceModal({ isOpen, onClose, service, locationSlug, i
                         animate={{ opacity: 1 }}
                         exit={{ opacity: 0 }}
                         onClick={onClose}
-                        className="fixed inset-0 bg-black/60 backdrop-blur-sm z-50 overflow-y-auto flex items-center justify-center p-4"
+                        className="fixed inset-0 bg-black/60 backdrop-blur-sm z-[100] overflow-y-auto flex items-center justify-center p-4 md:p-8"
                     >
                         {/* Modal Content */}
                         <motion.div
@@ -83,7 +84,19 @@ export default function ServiceModal({ isOpen, onClose, service, locationSlug, i
                                         {/* Context-Aware Booking Button */}
                                         {locationSlug ? (
                                             isAvailableAtLocation ? (
-                                                <button className={`flex-1 px-8 py-4 rounded-full text-sm font-bold tracking-widest uppercase transition-colors ${theme.button} ${theme.buttonText}`}>
+                                                <button
+                                                    onClick={() => {
+                                                        if (onBook) {
+                                                            onBook();
+                                                            // We might want to keep it open or close it? 
+                                                            // Usually booking modal takes over, so verify logic.
+                                                            // onClose(); // Let parent handle closing if needed, or close here. 
+                                                            // In location page: handleBookService calls setBookingService and setSelectedService(null).
+                                                            // So parent closes it. Perfect.
+                                                        }
+                                                    }}
+                                                    className={`flex-1 px-8 py-4 rounded-full text-sm font-bold tracking-widest uppercase transition-colors ${theme.button} ${theme.buttonText}`}
+                                                >
                                                     Book Now
                                                 </button>
                                             ) : (
@@ -108,17 +121,27 @@ export default function ServiceModal({ isOpen, onClose, service, locationSlug, i
                                 </div>
 
                                 {/* Right Col: Visuals */}
-                                <div className={`relative h-64 lg:h-auto order-1 lg:order-2 flex items-center justify-center ${isTouch ? 'bg-stone-50' : 'bg-[#1E293B]/50'}`}>
-                                    <div className={`absolute inset-0 opacity-10 ${isTouch ? 'bg-[#BFA078]' : 'bg-[#38BDF8]'}`} />
+                                <div className={`relative h-64 lg:h-auto order-1 lg:order-2 overflow-hidden ${isTouch ? 'bg-stone-50' : 'bg-[#1E293B]'}`}>
+                                    {/* Image with overlay */}
+                                    <div className="absolute inset-0">
+                                        <img
+                                            src={service.image}
+                                            alt={service.title}
+                                            className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
+                                        />
+                                        <div className={`absolute inset-0 opacity-20 ${isTouch ? 'bg-[#BFA078] mix-blend-color' : 'bg-[#38BDF8] mix-blend-overlay'}`} />
+                                    </div>
 
-                                    <div className="text-center relative z-10">
-                                        <div className={`w-20 h-20 mx-auto mb-6 rounded-full flex items-center justify-center ${isTouch ? 'bg-white text-[#BFA078] shadow-lg' : 'bg-[#0F172A] text-[#38BDF8] shadow-xl shadow-blue-900/20'}`}>
-                                            <Sparkles className="w-8 h-8" />
+                                    {/* Duration / Daily Badge (Glass Card Style) */}
+                                    <div className={`absolute bottom-6 left-6 right-6 p-4 rounded-xl backdrop-blur-md border flex justify-between items-center shadow-lg ${isTouch ? 'bg-white/80 border-white/40 shadow-[#BFA078]/10' : 'bg-[#0F172A]/80 border-white/10 shadow-[#38BDF8]/10'}`}>
+                                        <div className="flex flex-col">
+                                            <span className={`text-[10px] font-bold uppercase tracking-wider mb-0.5 ${isTouch ? 'text-[#BFA078]' : 'text-[#38BDF8]'}`}>Duration</span>
+                                            <span className={`text-xs font-bold ${isTouch ? 'text-[#4A4A4A]' : 'text-white'}`}>60 / 90 Min</span>
                                         </div>
-                                        <h3 className={`text-xl mb-2 ${theme.fontHead}`}>Experience It</h3>
-                                        <div className="flex gap-4 justify-center text-xs font-bold tracking-widest opacity-60 uppercase">
-                                            <span className="flex items-center gap-1"><Clock className="w-3 h-3" /> 60/90 Min</span>
-                                            <span className="flex items-center gap-1"><Calendar className="w-3 h-3" /> Daily</span>
+                                        <div className={`w-px h-8 ${isTouch ? 'bg-[#BFA078]/20' : 'bg-white/10'}`} />
+                                        <div className="flex flex-col text-right">
+                                            <span className={`text-[10px] font-bold uppercase tracking-wider mb-0.5 ${isTouch ? 'text-[#BFA078]' : 'text-[#38BDF8]'}`}>Availability</span>
+                                            <span className={`text-xs font-bold ${isTouch ? 'text-[#4A4A4A]' : 'text-white'}`}>Daily</span>
                                         </div>
                                     </div>
                                 </div>

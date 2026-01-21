@@ -1,0 +1,1640 @@
+[
+  {
+    "name": "Heights Wellness Retreat",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "13750 US Hwy 281 N, Suite 925",
+      "addressLocality": "San Antonio",
+      "addressRegion": "TX",
+      "postalCode": "78232"
+    },
+    "telephone": "(844) 297-4007",
+    "url": "https://www.heightswellnessretreat.com/",
+    "slug": "www.heightswellnessretreat.com"
+  },
+  {
+    "name": "Massage Heights Ironworks",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2721 East 86th Street, Suite 160",
+      "addressLocality": "Indianapolis",
+      "addressRegion": "IN",
+      "postalCode": "46240"
+    },
+    "telephone": "(317) 659-8151",
+    "url": "https://www.heightswellnessretreat.com/ironworks/",
+    "slug": "ironworks"
+  },
+  {
+    "name": "Massage Heights 4S Ranch",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "10413 Craftsman Way, Suite 100",
+      "addressLocality": "San Diego",
+      "addressRegion": "CA",
+      "postalCode": "92127"
+    },
+    "telephone": "(858) 346-6542",
+    "url": "https://www.heightswellnessretreat.com/4s-ranch/",
+    "slug": "4s-ranch"
+  },
+  {
+    "name": "Massage Heights Jetton Village",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "19818 North Cove Road, Suite A, ",
+      "addressLocality": "Cornelius",
+      "addressRegion": "NC",
+      "postalCode": "28031"
+    },
+    "telephone": "(704) 706-2065",
+    "url": "https://www.heightswellnessretreat.com/jetton-village/",
+    "slug": "jetton-village"
+  },
+  {
+    "name": "Massage Heights Abilene",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "3777 Catclaw Drive, ",
+      "addressLocality": "Abilene",
+      "addressRegion": "TX",
+      "postalCode": "79606"
+    },
+    "telephone": "(325) 309-5047",
+    "url": "https://www.heightswellnessretreat.com/abilene/",
+    "slug": "abilene"
+  },
+  {
+    "name": "Massage Heights Johnston",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "5441 Northwest 86th Street, Suite 300",
+      "addressLocality": "Johnston",
+      "addressRegion": "IA",
+      "postalCode": "50131"
+    },
+    "telephone": "(515) 325-4367",
+    "url": "https://www.heightswellnessretreat.com/johnston/",
+    "slug": "johnston"
+  },
+  {
+    "name": "Massage Heights Kingwood",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "4580 Kingwood Drive, Suite C",
+      "addressLocality": "Kingwood",
+      "addressRegion": "TX",
+      "postalCode": "77345"
+    },
+    "telephone": "(713) 322-9175",
+    "url": "https://www.heightswellnessretreat.com/kingwood/",
+    "slug": "kingwood"
+  },
+  {
+    "name": "Massage Heights Adobe Plaza",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1371 West Warm Springs Road, Suite B",
+      "addressLocality": "Henderson",
+      "addressRegion": "NV",
+      "postalCode": "89014"
+    },
+    "telephone": "(702) 718-5930",
+    "url": "https://www.heightswellnessretreat.com/adobe-plaza/",
+    "slug": "adobe-plaza"
+  },
+  {
+    "name": "Massage Heights Adobe Plaza",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1371 West Warm Springs Road, Suite B",
+      "addressLocality": "Henderson",
+      "addressRegion": "NV",
+      "postalCode": "89014"
+    },
+    "telephone": "(702) 718-5930",
+    "url": "https://www.heightswellnessretreat.com/adobe-plaza/gibson-springs/",
+    "slug": "gibson-springs"
+  },
+  {
+    "name": "Massage Heights Adobe Plaza",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1371 West Warm Springs Road, Suite B",
+      "addressLocality": "Henderson",
+      "addressRegion": "NV",
+      "postalCode": "89014"
+    },
+    "telephone": "(702) 718-5930",
+    "url": "https://www.heightswellnessretreat.com/adobe-plaza/whitney/",
+    "slug": "whitney"
+  },
+  {
+    "name": "Massage Heights Sugarland",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1875 Highway 6, Suite 500",
+      "addressLocality": "Sugar Land",
+      "addressRegion": "TX",
+      "postalCode": "77478"
+    },
+    "telephone": "(281) 532-8702",
+    "url": "https://www.heightswellnessretreat.com/sugarland/",
+    "slug": "sugarland"
+  },
+  {
+    "name": "Massage Heights The Woodlands",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1900 Lake Woodlands Drive, Suite 400",
+      "addressLocality": "The Woodlands",
+      "addressRegion": "TX",
+      "postalCode": "77380"
+    },
+    "telephone": "(832) 900-7788",
+    "url": "https://www.heightswellnessretreat.com/the-woodlands/",
+    "slug": "the-woodlands"
+  },
+  {
+    "name": "Massage Heights Alamo Heights",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "999 East Basse Road, Suite 165",
+      "addressLocality": "San Antonio",
+      "addressRegion": "TX",
+      "postalCode": "78209"
+    },
+    "telephone": "(210) 343-1116",
+    "url": "https://www.heightswellnessretreat.com/alamo-heights/",
+    "slug": "alamo-heights"
+  },
+  {
+    "name": "Massage Heights Leawood",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "4800 West 135th Street, Suite 270",
+      "addressLocality": "Leawood",
+      "addressRegion": "KS",
+      "postalCode": "66209"
+    },
+    "telephone": "(913) 285-8228",
+    "url": "https://www.heightswellnessretreat.com/leawood/",
+    "slug": "leawood"
+  },
+  {
+    "name": "Massage Heights Leawood",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "4800 West 135th Street, Suite 270",
+      "addressLocality": "Leawood",
+      "addressRegion": "KS",
+      "postalCode": "66209"
+    },
+    "telephone": "(913) 285-8228",
+    "url": "https://www.heightswellnessretreat.com/leawood/overland-park/",
+    "slug": "overland-park"
+  },
+  {
+    "name": "Massage Heights Leawood",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "4800 West 135th Street, Suite 270",
+      "addressLocality": "Leawood",
+      "addressRegion": "KS",
+      "postalCode": "66209"
+    },
+    "telephone": "(913) 285-8228",
+    "url": "https://www.heightswellnessretreat.com/leawood/overland-park/cbd-therapy/",
+    "slug": "cbd-therapy"
+  },
+  {
+    "name": "Massage Heights Lenexa City Center",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "16808 West 89th Street, ",
+      "addressLocality": "Lenexa",
+      "addressRegion": "KS",
+      "postalCode": "66219"
+    },
+    "telephone": "(913) 521-5808",
+    "url": "https://www.heightswellnessretreat.com/lenexa-city-center/olathe/led-light-therapy/",
+    "slug": "led-light-therapy"
+  },
+  {
+    "name": "Massage Heights Lenexa City Center",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "16808 West 89th Street, ",
+      "addressLocality": "Lenexa",
+      "addressRegion": "KS",
+      "postalCode": "66219"
+    },
+    "telephone": "(913) 521-5808",
+    "url": "https://www.heightswellnessretreat.com/lenexa-city-center/olathe/",
+    "slug": "olathe"
+  },
+  {
+    "name": "Massage Heights Leon Springs",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "23535 W Interstate 10 Frontage Road, Ste 2104",
+      "addressLocality": "San Antonio",
+      "addressRegion": "TX",
+      "postalCode": "78257"
+    },
+    "telephone": "(210) 361-8075",
+    "url": "https://www.heightswellnessretreat.com/leon-springs/",
+    "slug": "leon-springs"
+  },
+  {
+    "name": "Massage Heights Ames",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "637 Lincoln Way, Suite 103",
+      "addressLocality": "Ames",
+      "addressRegion": "IA",
+      "postalCode": "50010"
+    },
+    "telephone": "(515) 808-5360",
+    "url": "https://www.heightswellnessretreat.com/ames/",
+    "slug": "ames"
+  },
+  {
+    "name": "Massage Heights Lenexa City Center",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "16808 West 89th Street, ",
+      "addressLocality": "Lenexa",
+      "addressRegion": "KS",
+      "postalCode": "66219"
+    },
+    "telephone": "(913) 521-5808",
+    "url": "https://www.heightswellnessretreat.com/lenexa-city-center/",
+    "slug": "lenexa-city-center"
+  },
+  {
+    "name": "Massage Heights Shoal Creek",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "9225 Northeast Missouri Highway 152, ",
+      "addressLocality": "Kansas City",
+      "addressRegion": "MO",
+      "postalCode": "64158"
+    },
+    "telephone": "(816) 693-2354",
+    "url": "https://www.heightswellnessretreat.com/shoal-creek/",
+    "slug": "shoal-creek"
+  },
+  {
+    "name": "Massage Heights Shoal Creek",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "9225 Northeast Missouri Highway 152, ",
+      "addressLocality": "Kansas City",
+      "addressRegion": "MO",
+      "postalCode": "64158"
+    },
+    "telephone": "(816) 693-2354",
+    "url": "https://www.heightswellnessretreat.com/shoal-creek/excelsior-springs/",
+    "slug": "excelsior-springs"
+  },
+  {
+    "name": "Massage Heights Shoal Creek",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "9225 Northeast Missouri Highway 152, ",
+      "addressLocality": "Kansas City",
+      "addressRegion": "MO",
+      "postalCode": "64158"
+    },
+    "telephone": "(816) 693-2354",
+    "url": "https://www.heightswellnessretreat.com/shoal-creek/liberty/",
+    "slug": "liberty"
+  },
+  {
+    "name": "Massage Heights Ankeny",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2732 Southeast Delaware Avenue, Suite 260",
+      "addressLocality": "Ankeny",
+      "addressRegion": "IA",
+      "postalCode": "50021"
+    },
+    "telephone": "(515) 325-8416",
+    "url": "https://www.heightswellnessretreat.com/ankeny/",
+    "slug": "ankeny"
+  },
+  {
+    "name": "Massage Heights Medical Center",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "9820 Huebner Road, Suite 101",
+      "addressLocality": "San Antonio",
+      "addressRegion": "TX",
+      "postalCode": "78240"
+    },
+    "telephone": "(210) 920-6540",
+    "url": "https://www.heightswellnessretreat.com/medical-center/",
+    "slug": "medical-center"
+  },
+  {
+    "name": "Massage Heights Town and Country",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "600 West Sam Houston Parkway N, Suite 740",
+      "addressLocality": "Houston",
+      "addressRegion": "TX",
+      "postalCode": "77024"
+    },
+    "telephone": "(832) 847-7648",
+    "url": "https://www.heightswellnessretreat.com/memorial-city/",
+    "slug": "memorial-city"
+  },
+  {
+    "name": "Massage Heights Bandera",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "9110 North Loop 1604 West Access Rd., Suite 106",
+      "addressLocality": "San Antonio",
+      "addressRegion": "TX",
+      "postalCode": "78249"
+    },
+    "telephone": "(210) 361-7168",
+    "url": "https://www.heightswellnessretreat.com/bandera/",
+    "slug": "bandera"
+  },
+  {
+    "name": "Massage Heights Midtown Houston",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2625 Louisiana Street, Suite H",
+      "addressLocality": "Houston",
+      "addressRegion": "TX",
+      "postalCode": "77006"
+    },
+    "telephone": "(832) 210-1761",
+    "url": "https://www.heightswellnessretreat.com/midtown-houston/",
+    "slug": "midtown-houston"
+  },
+  {
+    "name": "Massage Heights Mission Viejo",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "26032 Marguerite Parkway, Suite A2",
+      "addressLocality": "Mission Viejo",
+      "addressRegion": "CA",
+      "postalCode": "92692"
+    },
+    "telephone": "(949) 528-4390",
+    "url": "https://www.heightswellnessretreat.com/mission-viejo/",
+    "slug": "mission-viejo"
+  },
+  {
+    "name": "Massage Heights Baybrook",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1373 Bay Area Boulevard, ",
+      "addressLocality": "Webster",
+      "addressRegion": "TX",
+      "postalCode": "77598"
+    },
+    "telephone": "(832) 934-9035",
+    "url": "https://www.heightswellnessretreat.com/baybrook/",
+    "slug": "baybrook"
+  },
+  {
+    "name": "Massage Heights Baybrook",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1373 Bay Area Boulevard, ",
+      "addressLocality": "Webster",
+      "addressRegion": "TX",
+      "postalCode": "77598"
+    },
+    "telephone": "(832) 934-9035",
+    "url": "https://www.heightswellnessretreat.com/baybrook/clear-lake-city/",
+    "slug": "clear-lake-city"
+  },
+  {
+    "name": "Massage Heights Morristown",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "40 West Park Place, Suite 7",
+      "addressLocality": "Morristown",
+      "addressRegion": "NJ",
+      "postalCode": "07960"
+    },
+    "telephone": "(973) 840-8875",
+    "url": "https://www.heightswellnessretreat.com/morristown/",
+    "slug": "morristown"
+  },
+  {
+    "name": "Massage Heights Mueller",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1911 Aldrich Street, Suite 170",
+      "addressLocality": "Austin",
+      "addressRegion": "TX",
+      "postalCode": "78723"
+    },
+    "telephone": "(512) 967-0624",
+    "url": "https://www.heightswellnessretreat.com/mueller/",
+    "slug": "mueller"
+  },
+  {
+    "name": "Massage Heights New Braunfels - Creekside",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2830 Town Center Drive, Suite 125",
+      "addressLocality": "New Braunfels",
+      "addressRegion": "TX",
+      "postalCode": "78130"
+    },
+    "telephone": "(832) 934-8801",
+    "url": "https://www.heightswellnessretreat.com/new-braunfels/",
+    "slug": "new-braunfels"
+  },
+  {
+    "name": "Massage Heights Newport Beach",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1334 Bison Avenue, ",
+      "addressLocality": "Newport Beach",
+      "addressRegion": "CA",
+      "postalCode": "92660"
+    },
+    "telephone": "(949) 644-7352",
+    "url": "https://www.heightswellnessretreat.com/newport-beach/",
+    "slug": "newport-beach"
+  },
+  {
+    "name": "Massage Heights North Natomas",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2761 Del Paso Road, Suite 100",
+      "addressLocality": "Sacramento",
+      "addressRegion": "CA",
+      "postalCode": "95835"
+    },
+    "telephone": "(530) 443-5029",
+    "url": "https://www.heightswellnessretreat.com/north-natomas/",
+    "slug": "north-natomas"
+  },
+  {
+    "name": "Massage Heights Hamilton Marketplace",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "5800 Nave Drive, Suite H",
+      "addressLocality": "Novato",
+      "addressRegion": "CA",
+      "postalCode": "94949"
+    },
+    "telephone": "(415) 488-8255",
+    "url": "https://www.heightswellnessretreat.com/novato/",
+    "slug": "novato"
+  },
+  {
+    "name": "Massage Heights 1604 & Bulverde Rd. ",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "17230 Autry Pond Rd, Ste 113",
+      "addressLocality": "San Antonio",
+      "addressRegion": "TX",
+      "postalCode": "78247"
+    },
+    "telephone": "(210) 361-2257",
+    "url": "https://www.heightswellnessretreat.com/bulverde/",
+    "slug": "bulverde"
+  },
+  {
+    "name": "Massage Heights Nugget Plaza",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "761 Pleasant Grove Boulevard, Suite 120",
+      "addressLocality": "Roseville",
+      "addressRegion": "CA",
+      "postalCode": "95678"
+    },
+    "telephone": "(916) 302-4374",
+    "url": "https://www.heightswellnessretreat.com/nugget-plaza/",
+    "slug": "nugget-plaza"
+  },
+  {
+    "name": "Massage Heights Meridian and Main",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1438 West Main Street, Suite 103",
+      "addressLocality": "Carmel",
+      "addressRegion": "IN",
+      "postalCode": "46032"
+    },
+    "telephone": "(317) 824-9258",
+    "url": "https://www.heightswellnessretreat.com/carmel/",
+    "slug": "carmel"
+  },
+  {
+    "name": "Massage Heights Parmer Crossing",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "9231 West Parmer Lane, Suite 103",
+      "addressLocality": "Austin",
+      "addressRegion": "TX",
+      "postalCode": "78717"
+    },
+    "telephone": "(512) 967-0729",
+    "url": "https://www.heightswellnessretreat.com/parmer-crossing/",
+    "slug": "parmer-crossing"
+  },
+  {
+    "name": "Massage Heights Pine Ridge Crossing",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2348 Pine Ridge Road, ",
+      "addressLocality": "Naples",
+      "addressRegion": "FL",
+      "postalCode": "34109"
+    },
+    "telephone": "(239) 734-7323",
+    "url": "https://www.heightswellnessretreat.com/pine-ridge-crossing/",
+    "slug": "pine-ridge-crossing"
+  },
+  {
+    "name": "Massage Heights Carmel Valley",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "3810 Valley Centre Drive, Suite 901",
+      "addressLocality": "San Diego",
+      "addressRegion": "CA",
+      "postalCode": "92130"
+    },
+    "telephone": "(858) 264-0548",
+    "url": "https://www.heightswellnessretreat.com/carmel-valley/",
+    "slug": "carmel-valley"
+  },
+  {
+    "name": "Massage Heights Potranco Village",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "430 West Loop 1604 North, Suite 111",
+      "addressLocality": "San Antonio",
+      "addressRegion": "TX",
+      "postalCode": "78251"
+    },
+    "telephone": "(210) 762-6310",
+    "url": "https://www.heightswellnessretreat.com/potranco-village/",
+    "slug": "potranco-village"
+  },
+  {
+    "name": "Massage Heights Alamo Ranch",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "11975 Alamo Ranch Pkwy, Suite 106, ",
+      "addressLocality": "San Antonio",
+      "addressRegion": "TX",
+      "postalCode": "78253"
+    },
+    "telephone": "(210) 585-4362",
+    "url": "https://www.heightswellnessretreat.com/alamo-ranch/alamo-ranch/",
+    "slug": "alamo-ranch"
+  },
+  {
+    "name": "Massage Heights Rancho Penasquitos",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "13223 Black Mountain Road, Suite 7",
+      "addressLocality": "San Diego",
+      "addressRegion": "CA",
+      "postalCode": "92129"
+    },
+    "telephone": "(858) 239-2367",
+    "url": "https://www.heightswellnessretreat.com/rancho-penasquitos/",
+    "slug": "rancho-penasquitos"
+  },
+  {
+    "name": "Massage Heights Cedar Park",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "5001 183A Frontage Road, Suite 200",
+      "addressLocality": "Cedar Park",
+      "addressRegion": "TX",
+      "postalCode": "78613"
+    },
+    "telephone": "(512) 980-1651",
+    "url": "https://www.heightswellnessretreat.com/cedar-park/",
+    "slug": "cedar-park"
+  },
+  {
+    "name": "Massage Heights River Oaks",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2055 Westheimer Road, Suite 155",
+      "addressLocality": "Houston",
+      "addressRegion": "TX",
+      "postalCode": "77098"
+    },
+    "telephone": "(713) 588-0170",
+    "url": "https://www.heightswellnessretreat.com/river-oaks/",
+    "slug": "river-oaks"
+  },
+  {
+    "name": "Massage Heights Robertsons Creek",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "5801 Long Prairie Road, Suite 750",
+      "addressLocality": "Flower Mound",
+      "addressRegion": "TX",
+      "postalCode": "75028"
+    },
+    "telephone": "(281) 612-8508",
+    "url": "https://www.heightswellnessretreat.com/robertsons-creek/",
+    "slug": "robertsons-creek"
+  },
+  {
+    "name": "Massage Heights Centerra",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "5865 Sky Pond Drive, Suite G112",
+      "addressLocality": "Loveland",
+      "addressRegion": "CO",
+      "postalCode": "80538"
+    },
+    "telephone": "(970) 410-2911",
+    "url": "https://www.heightswellnessretreat.com/centerra/",
+    "slug": "centerra"
+  },
+  {
+    "name": "Massage Heights San Felipe Voss",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1415 South Voss Road, Suite 150",
+      "addressLocality": "Houston",
+      "addressRegion": "TX",
+      "postalCode": "77057"
+    },
+    "telephone": "(713) 960-4659",
+    "url": "https://www.heightswellnessretreat.com/san-felipe-voss/",
+    "slug": "san-felipe-voss"
+  },
+  {
+    "name": "Massage Heights Sea Girt",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2157 Route 35, Suite 1B",
+      "addressLocality": "Sea Girt",
+      "addressRegion": "NJ",
+      "postalCode": "08750"
+    },
+    "telephone": "(732) 523-1807",
+    "url": "https://www.heightswellnessretreat.com/sea-girt/",
+    "slug": "sea-girt"
+  },
+  {
+    "name": "Massage Heights Sea Girt",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2157 Route 35, Suite 1B",
+      "addressLocality": "Sea Girt",
+      "addressRegion": "NJ",
+      "postalCode": "08750"
+    },
+    "telephone": "(732) 523-1807",
+    "url": "https://www.heightswellnessretreat.com/sea-girt/monmouth-county/",
+    "slug": "monmouth-county"
+  },
+  {
+    "name": "Massage Heights Sea Girt",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2157 Route 35, Suite 1B",
+      "addressLocality": "Sea Girt",
+      "addressRegion": "NJ",
+      "postalCode": "08750"
+    },
+    "telephone": "(732) 523-1807",
+    "url": "https://www.heightswellnessretreat.com/sea-girt/point-pleasant/",
+    "slug": "point-pleasant"
+  },
+  {
+    "name": "Massage Heights Champions Village",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "5403 Farm to Market 1960 Road West,, Suite A",
+      "addressLocality": "Houston",
+      "addressRegion": "TX",
+      "postalCode": "77069"
+    },
+    "telephone": "(281) 324-8842",
+    "url": "https://www.heightswellnessretreat.com/champions-village/",
+    "slug": "champions-village"
+  },
+  {
+    "name": "Massage Heights Shadow Creek",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2810 Business Center Drive, Suite 118",
+      "addressLocality": "Pearland",
+      "addressRegion": "TX",
+      "postalCode": "77584"
+    },
+    "telephone": "(281) 688-2496",
+    "url": "https://www.heightswellnessretreat.com/shadow-creek/",
+    "slug": "shadow-creek"
+  },
+  {
+    "name": "Massage Heights Shavano Park",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "16635 Huebner Road, Suite 102",
+      "addressLocality": "San Antonio",
+      "addressRegion": "TX",
+      "postalCode": "78248"
+    },
+    "telephone": "(210) 987-8351",
+    "url": "https://www.heightswellnessretreat.com/shavano-park/",
+    "slug": "shavano-park"
+  },
+  {
+    "name": "Massage Heights Chino Hills",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "13925 City Center Drive, Suite 2043",
+      "addressLocality": "Chino Hills",
+      "addressRegion": "CA",
+      "postalCode": "91709"
+    },
+    "telephone": "(909) 810-2899",
+    "url": "https://www.heightswellnessretreat.com/chino-hills/",
+    "slug": "chino-hills"
+  },
+  {
+    "name": "Massage Heights South Pointe Plaza",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "10420 South Eastern Avenue, Suite 110",
+      "addressLocality": "Henderson",
+      "addressRegion": "NV",
+      "postalCode": "89052"
+    },
+    "telephone": "(702) 766-6220",
+    "url": "https://www.heightswellnessretreat.com/south-pointe-plaza/",
+    "slug": "south-pointe-plaza"
+  },
+  {
+    "name": "Massage Heights Southlake",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "100 West Southlake Boulevard, Suite 175",
+      "addressLocality": "Southlake",
+      "addressRegion": "TX",
+      "postalCode": "76092"
+    },
+    "telephone": "(817) 697-2740",
+    "url": "https://www.heightswellnessretreat.com/southlake/",
+    "slug": "southlake"
+  },
+  {
+    "name": "Massage Heights Cinco Ranch",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "6501 South Fry Road, Suite 900",
+      "addressLocality": "Katy",
+      "addressRegion": "TX",
+      "postalCode": "77494"
+    },
+    "telephone": "(281) 816-6991",
+    "url": "https://www.heightswellnessretreat.com/cinco-ranch/",
+    "slug": "cinco-ranch"
+  },
+  {
+    "name": "Massage Heights Southpark Meadows",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "9600 South Interstate 35 Frontage Road, Suite D-200",
+      "addressLocality": "Austin",
+      "addressRegion": "TX",
+      "postalCode": "78748"
+    },
+    "telephone": "(512) 645-1721",
+    "url": "https://www.heightswellnessretreat.com/southpark-meadows/",
+    "slug": "southpark-meadows"
+  },
+  {
+    "name": "Massage Heights Spring Branch Bulverde",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "286 Singing Oaks, Suite 101",
+      "addressLocality": "Spring Branch",
+      "addressRegion": "TX",
+      "postalCode": "78070"
+    },
+    "telephone": "(830) 420-0540",
+    "url": "https://www.heightswellnessretreat.com/spring-branch-bulverde/",
+    "slug": "spring-branch-bulverde"
+  },
+  {
+    "name": "Massage Heights College Metcalf Plaza",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "11008 Metcalf Avenue, ",
+      "addressLocality": "Overland Park",
+      "addressRegion": "KS",
+      "postalCode": "66210"
+    },
+    "telephone": "(913) 521-8233",
+    "url": "https://www.heightswellnessretreat.com/college-metcalf-plaza/",
+    "slug": "college-metcalf-plaza"
+  },
+  {
+    "name": "Massage Heights Spring Creek",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "3550 Rayford Road, Suite 180",
+      "addressLocality": "Spring",
+      "addressRegion": "TX",
+      "postalCode": "77386"
+    },
+    "telephone": "(832) 900-7222",
+    "url": "https://www.heightswellnessretreat.com/spring-creek/",
+    "slug": "spring-creek"
+  },
+  {
+    "name": "Massage Heights Crocker Park",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "143 Crocker Park Boulevard, ",
+      "addressLocality": "Westlake",
+      "addressRegion": "OH",
+      "postalCode": "44145"
+    },
+    "telephone": "(440) 336-8429",
+    "url": "https://www.heightswellnessretreat.com/crocker-park/",
+    "slug": "crocker-park"
+  },
+  {
+    "name": "Massage Heights Stone Oak",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "523 Med Court, Suite 101 ",
+      "addressLocality": "San Antonio",
+      "addressRegion": "TX",
+      "postalCode": "78258"
+    },
+    "telephone": "(210) 361-7706",
+    "url": "https://www.heightswellnessretreat.com/stone-oak/",
+    "slug": "stone-oak"
+  },
+  {
+    "name": "Massage Heights Cross Creek",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "27120 Fulshear Bend Drive, Ste 800",
+      "addressLocality": "Katy",
+      "addressRegion": "TX",
+      "postalCode": "77494"
+    },
+    "telephone": "(832) 981-5668",
+    "url": "https://www.heightswellnessretreat.com/cross-creek/",
+    "slug": "cross-creek"
+  },
+  {
+    "name": "Massage Heights Stonebridge Ranch",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "6150 Eldorado Parkway, Suite 160",
+      "addressLocality": "McKinney",
+      "addressRegion": "TX",
+      "postalCode": "75070"
+    },
+    "telephone": "(972) 694-6863",
+    "url": "https://www.heightswellnessretreat.com/stonebridge-ranch/",
+    "slug": "stonebridge-ranch"
+  },
+  {
+    "name": "Massage Heights Stonecrest",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "7926-B Rea Road, ",
+      "addressLocality": "Charlotte",
+      "addressRegion": "NC",
+      "postalCode": "28277"
+    },
+    "telephone": "(704) 741-8650",
+    "url": "https://www.heightswellnessretreat.com/stonecrest/",
+    "slug": "stonecrest"
+  },
+  {
+    "name": "Massage Heights Cypress Towne Center",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "25845 Northwest Freeway, Suite 1086-B",
+      "addressLocality": "Cypress",
+      "addressRegion": "TX",
+      "postalCode": "77429"
+    },
+    "telephone": "(832) 895-7816",
+    "url": "https://www.heightswellnessretreat.com/cypress-towne-center/",
+    "slug": "cypress-towne-center"
+  },
+  {
+    "name": "Massage Heights The Greens at Strongsville",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "18240 Royalton Road, ",
+      "addressLocality": "Strongsville",
+      "addressRegion": "OH",
+      "postalCode": "44136"
+    },
+    "telephone": "(440) 530-9060",
+    "url": "https://www.heightswellnessretreat.com/strongsville/",
+    "slug": "strongsville"
+  },
+  {
+    "name": "Massage Heights Summerwood",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "14243 E Sam Houston, Pkwy N Suite 600",
+      "addressLocality": "Houston",
+      "addressRegion": "TX",
+      "postalCode": "77044"
+    },
+    "telephone": "(281) 990-4651",
+    "url": "https://www.heightswellnessretreat.com/summerwood/",
+    "slug": "summerwood"
+  },
+  {
+    "name": "Massage Heights Decatur",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2570 Blackmon Drive, Suite 340",
+      "addressLocality": "Decatur",
+      "addressRegion": "GA",
+      "postalCode": "30033"
+    },
+    "telephone": "(404) 948-5807",
+    "url": "https://www.heightswellnessretreat.com/decatur/",
+    "slug": "decatur"
+  },
+  {
+    "name": "Massage Heights Summit Fair",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "970 Northwest Blue Parkway, ",
+      "addressLocality": "Lee's Summit",
+      "addressRegion": "MO",
+      "postalCode": "64086"
+    },
+    "telephone": "(816) 677-6465",
+    "url": "https://www.heightswellnessretreat.com/summit-fair/",
+    "slug": "summit-fair"
+  },
+  {
+    "name": "Massage Heights Summit Fair",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "970 Northwest Blue Parkway, ",
+      "addressLocality": "Lee's Summit",
+      "addressRegion": "MO",
+      "postalCode": "64086"
+    },
+    "telephone": "(816) 677-6465",
+    "url": "https://www.heightswellnessretreat.com/summit-fair/kansas-city/",
+    "slug": "kansas-city"
+  },
+  {
+    "name": "Massage Heights Summit Fair",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "970 Northwest Blue Parkway, ",
+      "addressLocality": "Lee's Summit",
+      "addressRegion": "MO",
+      "postalCode": "64086"
+    },
+    "telephone": "(816) 677-6465",
+    "url": "https://www.heightswellnessretreat.com/summit-fair/blue-springs/",
+    "slug": "blue-springs"
+  },
+  {
+    "name": "Massage Heights Briargate",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "9288 Forest Bluffs View, ",
+      "addressLocality": "Colorado Springs",
+      "addressRegion": "CO",
+      "postalCode": "80920"
+    },
+    "telephone": "(719) 259-3092",
+    "url": "https://www.heightswellnessretreat.com/briargate/",
+    "slug": "briargate"
+  },
+  {
+    "name": "Massage Heights Tiffany Springs",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "9028 Northwest Skyview Avenue, ",
+      "addressLocality": "Kansas City",
+      "addressRegion": "MO",
+      "postalCode": "64154"
+    },
+    "telephone": "(816) 653-4237",
+    "url": "https://www.heightswellnessretreat.com/tiffany-springs/",
+    "slug": "tiffany-springs"
+  },
+  {
+    "name": "Massage Heights Delray Place",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "420 East Linton Boulevard, Suite 804",
+      "addressLocality": "Delray Beach",
+      "addressRegion": "FL",
+      "postalCode": "33483"
+    },
+    "telephone": "(561) 220-3849",
+    "url": "https://www.heightswellnessretreat.com/delray-place/",
+    "slug": "delray-place"
+  },
+  {
+    "name": "Massage Heights Brookhaven",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "305 Brookhaven Avenue, Suite B1160",
+      "addressLocality": "Atlanta",
+      "addressRegion": "GA",
+      "postalCode": "30319"
+    },
+    "telephone": "(404) 800-4777",
+    "url": "https://www.heightswellnessretreat.com/brookhaven/",
+    "slug": "brookhaven"
+  },
+  {
+    "name": "Massage Heights Towne Lake",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "9935 Barker Cypress Rd, Suite 135",
+      "addressLocality": "Cypress",
+      "addressRegion": "TX",
+      "postalCode": "77433"
+    },
+    "telephone": "(832) 463-4684",
+    "url": "https://www.heightswellnessretreat.com/towne-lake/",
+    "slug": "towne-lake"
+  },
+  {
+    "name": "Massage Heights Dublin Commons",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "5925 Dublin Boulevard, Suite 130",
+      "addressLocality": "Colorado Springs",
+      "addressRegion": "CO",
+      "postalCode": "80923"
+    },
+    "telephone": "(719) 259-3996",
+    "url": "https://www.heightswellnessretreat.com/dublin-commons/",
+    "slug": "dublin-commons"
+  },
+  {
+    "name": "Massage Heights TPC Parkway",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "22106 US Highway 281 North, Suite 104",
+      "addressLocality": "San Antonio",
+      "addressRegion": "TX",
+      "postalCode": "78258"
+    },
+    "telephone": "(210) 880-1562",
+    "url": "https://www.heightswellnessretreat.com/tpc-parkway/",
+    "slug": "tpc-parkway"
+  },
+  {
+    "name": "Massage Heights Vanderbilt",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "3003 West Holcombe Boulevard, Suite A",
+      "addressLocality": "Houston",
+      "addressRegion": "TX",
+      "postalCode": "77025"
+    },
+    "telephone": "(281) 864-3552",
+    "url": "https://www.heightswellnessretreat.com/vanderbilt/",
+    "slug": "vanderbilt"
+  },
+  {
+    "name": "Massage Heights Edgewood",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "4201 42nd Street Northeast, Suite 150",
+      "addressLocality": "Cedar Rapids",
+      "addressRegion": "IA",
+      "postalCode": "52402"
+    },
+    "telephone": "(319) 284-8726",
+    "url": "https://www.heightswellnessretreat.com/edgewood/",
+    "slug": "edgewood"
+  },
+  {
+    "name": "Massage Heights Victory Lakes",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2630 Gulf Freeway South, Suite E",
+      "addressLocality": "League City",
+      "addressRegion": "TX",
+      "postalCode": "77573"
+    },
+    "telephone": "(832) 702-8863",
+    "url": "https://www.heightswellnessretreat.com/victory-lakes/",
+    "slug": "victory-lakes"
+  },
+  {
+    "name": "Massage Heights Victory Lakes",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2630 Gulf Freeway South, Suite E",
+      "addressLocality": "League City",
+      "addressRegion": "TX",
+      "postalCode": "77573"
+    },
+    "telephone": "(832) 702-8863",
+    "url": "https://www.heightswellnessretreat.com/victory-lakes/texas-city/",
+    "slug": "texas-city"
+  },
+  {
+    "name": "Massage Heights Vintage Park",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "134 Vintage Park Boulevard, Suite D",
+      "addressLocality": "Houston",
+      "addressRegion": "TX",
+      "postalCode": "77070"
+    },
+    "telephone": "(832) 720-7540",
+    "url": "https://www.heightswellnessretreat.com/vintage-park/",
+    "slug": "vintage-park"
+  },
+  {
+    "name": "Massage Heights El Dorado Marketplace",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "11955 Dallas Parkway, Suite 900",
+      "addressLocality": "Frisco",
+      "addressRegion": "TX",
+      "postalCode": "75034"
+    },
+    "telephone": "(972) 853-4076",
+    "url": "https://www.heightswellnessretreat.com/el-dorado-marketplace/",
+    "slug": "el-dorado-marketplace"
+  },
+  {
+    "name": "Massage Heights Ward Parkway",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "8600 Ward Parkway, Suite 2115",
+      "addressLocality": "Kansas City",
+      "addressRegion": "MO",
+      "postalCode": "64114"
+    },
+    "telephone": "(816) 693-2237",
+    "url": "https://www.heightswellnessretreat.com/ward-parkway/",
+    "slug": "ward-parkway"
+  },
+  {
+    "name": "Massage Heights Washington Heights",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "103 Yale Street, Suite 700",
+      "addressLocality": "Houston",
+      "addressRegion": "TX",
+      "postalCode": "77007"
+    },
+    "telephone": "(713) 864-2403",
+    "url": "https://www.heightswellnessretreat.com/washington-heights/",
+    "slug": "washington-heights"
+  },
+  {
+    "name": "Massage Heights Fairway Centre",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "5661 Fairmont Parkway, Suite 100",
+      "addressLocality": "Pasadena",
+      "addressRegion": "TX",
+      "postalCode": "77505"
+    },
+    "telephone": "(832) 906-4299",
+    "url": "https://www.heightswellnessretreat.com/pasadena/",
+    "slug": "pasadena"
+  },
+  {
+    "name": "Massage Heights West Des Moines",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "640 South 50th Street, Suite 1130",
+      "addressLocality": "West Des Moines",
+      "addressRegion": "IA",
+      "postalCode": "50265"
+    },
+    "telephone": "(515) 631-5041",
+    "url": "https://www.heightswellnessretreat.com/west-des-moines/",
+    "slug": "west-des-moines"
+  },
+  {
+    "name": "Massage Heights Folsom",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "230 Palladio Parkway, Suite 1229",
+      "addressLocality": "Folsom",
+      "addressRegion": "CA",
+      "postalCode": "95630"
+    },
+    "telephone": "(916) 295-6974",
+    "url": "https://www.heightswellnessretreat.com/folsom/",
+    "slug": "folsom"
+  },
+  {
+    "name": "Massage Heights Fishers District",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "9705 Fishers District Drive, Suite 710",
+      "addressLocality": "Fishers",
+      "addressRegion": "IN",
+      "postalCode": "46037"
+    },
+    "telephone": "(317) 830-3157",
+    "url": "https://www.heightswellnessretreat.com/fishers-district/",
+    "slug": "fishers-district"
+  },
+  {
+    "name": "Massage Heights Front Range Village",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2912 Council Tree Avenue, Suite 106",
+      "addressLocality": "Fort Collins",
+      "addressRegion": "CO",
+      "postalCode": "80525"
+    },
+    "telephone": "(970) 410-3174",
+    "url": "https://www.heightswellnessretreat.com/front-range-village/",
+    "slug": "front-range-village"
+  },
+  {
+    "name": "Massage Heights Front Range Village",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2912 Council Tree Avenue, Suite 106",
+      "addressLocality": "Fort Collins",
+      "addressRegion": "CO",
+      "postalCode": "80525"
+    },
+    "telephone": "(970) 410-3174",
+    "url": "https://www.heightswellnessretreat.com/front-range-village/larimer-county/",
+    "slug": "larimer-county"
+  },
+  {
+    "name": "Massage Heights Boerne",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1560 River Road, Suite 105",
+      "addressLocality": "Boerne",
+      "addressRegion": "TX",
+      "postalCode": "78006"
+    },
+    "telephone": "(830) 215-4098",
+    "url": "https://www.heightswellnessretreat.com/boerne/",
+    "slug": "boerne"
+  },
+  {
+    "name": "Massage Heights Boerne",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1560 River Road, Suite 105",
+      "addressLocality": "Boerne",
+      "addressRegion": "TX",
+      "postalCode": "78006"
+    },
+    "telephone": "(830) 215-4098",
+    "url": "https://www.heightswellnessretreat.com/boerne/bandera-county/",
+    "slug": "bandera-county"
+  },
+  {
+    "name": "Massage Heights Boerne",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1560 River Road, Suite 105",
+      "addressLocality": "Boerne",
+      "addressRegion": "TX",
+      "postalCode": "78006"
+    },
+    "telephone": "(830) 215-4098",
+    "url": "https://www.heightswellnessretreat.com/boerne/kendall-county/",
+    "slug": "kendall-county"
+  },
+  {
+    "name": "Massage Heights North Thornton",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "14286 Lincoln Street, ",
+      "addressLocality": "Thornton",
+      "addressRegion": "CO",
+      "postalCode": "80023"
+    },
+    "telephone": "(720) 605-5769",
+    "url": "https://www.heightswellnessretreat.com/north-thornton/",
+    "slug": "north-thornton"
+  },
+  {
+    "name": "Heights Wellness Retreat Friendswood",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "303 West Parkwood Avenue, ",
+      "addressLocality": "Friendswood",
+      "addressRegion": "TX",
+      "postalCode": "77546"
+    },
+    "telephone": "(281) 595-8410",
+    "url": "https://www.heightswellnessretreat.com/friendswood/",
+    "slug": "friendswood"
+  },
+  {
+    "name": "Heights Wellness Retreat Friendswood",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "303 West Parkwood Avenue, ",
+      "addressLocality": "Friendswood",
+      "addressRegion": "TX",
+      "postalCode": "77546"
+    },
+    "telephone": "(281) 595-8410",
+    "url": "https://www.heightswellnessretreat.com/friendswood/alvin/",
+    "slug": "alvin"
+  },
+  {
+    "name": "Massage Heights Alamo Ranch",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "11975 Alamo Ranch Pkwy, Suite 106, ",
+      "addressLocality": "San Antonio",
+      "addressRegion": "TX",
+      "postalCode": "78253"
+    },
+    "telephone": "(210) 585-4362",
+    "url": "https://www.heightswellnessretreat.com/alamo-ranch/medina-county/",
+    "slug": "medina-county"
+  },
+  {
+    "name": "Massage Heights Addison",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "5290 Belt Line Road, Suite 122B",
+      "addressLocality": "Dallas",
+      "addressRegion": "TX",
+      "postalCode": "75254"
+    },
+    "telephone": "(972) 833-8167",
+    "url": "https://www.heightswellnessretreat.com/addison/",
+    "slug": "addison"
+  },
+  {
+    "name": "Massage Heights Schertz",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "3820 Farm to Market Road 3009, Suite 120",
+      "addressLocality": "Schertz",
+      "addressRegion": "TX",
+      "postalCode": "78154"
+    },
+    "telephone": "(210) 361-5129",
+    "url": "https://www.heightswellnessretreat.com/green-valley/",
+    "slug": "green-valley"
+  },
+  {
+    "name": "Massage Heights Dripping Springs",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "12680 W. US 290, Suite 140",
+      "addressLocality": "Austin",
+      "addressRegion": "TX",
+      "postalCode": "78737"
+    },
+    "telephone": "(512) 995-7925",
+    "url": "https://www.heightswellnessretreat.com/dripping-springs/",
+    "slug": "dripping-springs"
+  },
+  {
+    "name": "Massage Heights Gulf Coast Town Center",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "9902 Gulf Coast Main Street, Suite 105",
+      "addressLocality": "Fort Myers",
+      "addressRegion": "FL",
+      "postalCode": "33913"
+    },
+    "telephone": "(239) 319-4198",
+    "url": "https://www.heightswellnessretreat.com/gulf-coast-town-center/",
+    "slug": "gulf-coast-town-center"
+  },
+  {
+    "name": "Massage Heights Lakewood",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "6465 East Mockingbird Lane, Suite 370, ",
+      "addressLocality": "Dallas",
+      "addressRegion": "TX",
+      "postalCode": "75214"
+    },
+    "telephone": "(469) 809-1645",
+    "url": "https://www.heightswellnessretreat.com/lakewood/",
+    "slug": "lakewood"
+  },
+  {
+    "name": "Massage Heights Kingston",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1204 Ulster Avenue, Suite #2",
+      "addressLocality": "Kingston",
+      "addressRegion": "NY",
+      "postalCode": "12401"
+    },
+    "telephone": "(845) 203-2555",
+    "url": "https://www.heightswellnessretreat.com/kingston/",
+    "slug": "kingston"
+  },
+  {
+    "name": "Massage Heights Gunbarrel Road",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1925 Gunbarrel Road, Suite 113",
+      "addressLocality": "Chattanooga",
+      "addressRegion": "TN",
+      "postalCode": "37421"
+    },
+    "telephone": "(423) 436-7632",
+    "url": "https://www.heightswellnessretreat.com/gunbarrel-road/",
+    "slug": "gunbarrel-road"
+  },
+  {
+    "name": "Massage Heights Encinitas Marketplace",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "130 N. El Camino Real, Suite 5",
+      "addressLocality": "Encinitas",
+      "addressRegion": "CA",
+      "postalCode": "92024"
+    },
+    "telephone": "(760) 659-7500",
+    "url": "https://www.heightswellnessretreat.com/encinitas/",
+    "slug": "encinitas"
+  },
+  {
+    "name": "Massage Heights Hammock Cove",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "4525 Thomasson Drive, Suite 101",
+      "addressLocality": "Naples",
+      "addressRegion": "FL",
+      "postalCode": "34112"
+    },
+    "telephone": "(239) 558-0664",
+    "url": "https://www.heightswellnessretreat.com/hammock-cove/",
+    "slug": "hammock-cove"
+  },
+  {
+    "name": "Massage Heights Ingersoll",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "3708 Ingersoll Avenue, ",
+      "addressLocality": "Des Moines",
+      "addressRegion": "IA",
+      "postalCode": "50312"
+    },
+    "telephone": "(515) 420-0296",
+    "url": "https://www.heightswellnessretreat.com/ingersoll/",
+    "slug": "ingersoll"
+  },
+  {
+    "name": "Massage Heights Sherman Oaks",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "14652 Ventura Boulevard, Suite 100",
+      "addressLocality": "Sherman Oaks",
+      "addressRegion": "CA",
+      "postalCode": "91403"
+    },
+    "telephone": "(818) 408-4783",
+    "url": "https://www.heightswellnessretreat.com/sherman-oaks/",
+    "slug": "sherman-oaks"
+  },
+  {
+    "name": "Massage Heights Sherman Oaks",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "14652 Ventura Boulevard, Suite 100",
+      "addressLocality": "Sherman Oaks",
+      "addressRegion": "CA",
+      "postalCode": "91403"
+    },
+    "telephone": "(818) 408-4783",
+    "url": "https://www.heightswellnessretreat.com/sherman-oaks/los-angeles/",
+    "slug": "los-angeles"
+  },
+  {
+    "name": "Massage Heights Sherman Oaks",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "14652 Ventura Boulevard, Suite 100",
+      "addressLocality": "Sherman Oaks",
+      "addressRegion": "CA",
+      "postalCode": "91403"
+    },
+    "telephone": "(818) 408-4783",
+    "url": "https://www.heightswellnessretreat.com/sherman-oaks/van-nuys/",
+    "slug": "van-nuys"
+  },
+  {
+    "name": "Massage Heights Sherman Oaks",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "14652 Ventura Boulevard, Suite 100",
+      "addressLocality": "Sherman Oaks",
+      "addressRegion": "CA",
+      "postalCode": "91403"
+    },
+    "telephone": "(818) 408-4783",
+    "url": "https://www.heightswellnessretreat.com/sherman-oaks/encino/",
+    "slug": "encino"
+  },
+  {
+    "name": "Massage Heights Sherman Oaks",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "14652 Ventura Boulevard, Suite 100",
+      "addressLocality": "Sherman Oaks",
+      "addressRegion": "CA",
+      "postalCode": "91403"
+    },
+    "telephone": "(818) 408-4783",
+    "url": "https://www.heightswellnessretreat.com/sherman-oaks/studio-city/",
+    "slug": "studio-city"
+  },
+  {
+    "name": "Massage Heights Sherman Oaks",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "14652 Ventura Boulevard, Suite 100",
+      "addressLocality": "Sherman Oaks",
+      "addressRegion": "CA",
+      "postalCode": "91403"
+    },
+    "telephone": "(818) 408-4783",
+    "url": "https://www.heightswellnessretreat.com/sherman-oaks/valley-village/",
+    "slug": "valley-village"
+  },
+  {
+    "name": "Heights Wellness Retreat Porter Ranch",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "19765 Rinaldi Street, Suite A",
+      "addressLocality": "Porter Ranch",
+      "addressRegion": "CA",
+      "postalCode": "91326"
+    },
+    "telephone": "(818) 626-3598",
+    "url": "https://www.heightswellnessretreat.com/porter-ranch/",
+    "slug": "porter-ranch"
+  },
+  {
+    "name": "Heights Wellness Retreat of Cypress Waters",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "3001 Olympus Blvd, Suite 200",
+      "addressLocality": "Coppell",
+      "addressRegion": "TX",
+      "postalCode": "75019"
+    },
+    "telephone": "(972) 787-1240",
+    "url": "https://www.heightswellnessretreat.com/cypress-waters/",
+    "slug": "cypress-waters"
+  },
+  {
+    "name": "Heights Wellness Retreat UnCommons",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "6887 Helen Toland St, Ste 120",
+      "addressLocality": "Las Vegas",
+      "addressRegion": "NV",
+      "postalCode": "89113"
+    },
+    "telephone": "(725) 425-4336",
+    "url": "https://www.heightswellnessretreat.com/uncommons/",
+    "slug": "uncommons"
+  },
+  {
+    "name": "Heights Wellness Retreat Holly Springs",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "3125 McChesney Hill Loop, Suites 3121 and 3125",
+      "addressLocality": "Holly Springs",
+      "addressRegion": "NC",
+      "postalCode": "27540"
+    },
+    "telephone": "(919) 351-6674",
+    "url": "https://www.heightswellnessretreat.com/holly-springs/",
+    "slug": "holly-springs"
+  }
+]

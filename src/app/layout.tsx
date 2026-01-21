@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono, Work_Sans } from "next/font/google";
 import { Header } from "@/components/organisms/Header"; // [NEW]
+import { CartDrawer } from "@/components/organisms/CartDrawer";
 import "./globals.css";
+import { LocationProvider } from "@/context/LocationContext";
+import { CartProvider } from "@/context/CartContext";
 
 const workSans = Work_Sans({
   variable: "--font-work-sans",
@@ -26,6 +29,8 @@ export const metadata: Metadata = {
   },
 };
 
+import { Footer } from "@/components/organisms/Footer";
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -34,10 +39,16 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${workSans.variable} ${geistSans.variable} ${geistMono.variable} antialiased font-sans`}
+        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        <Header /> {/* [NEW] Global Header */}
-        {children}
+        <LocationProvider>
+          <CartProvider>
+            <Header /> {/* [NEW] Global Header */}
+            <CartDrawer />
+            {children}
+            <Footer />
+          </CartProvider>
+        </LocationProvider>
       </body>
     </html>
   );

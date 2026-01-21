@@ -7,7 +7,7 @@ import { MapPin, Phone, ArrowRight, X, Search, Navigation } from 'lucide-react';
 import { mockLocations, RetreatLocation } from '@/data/mockLocations';
 import { services } from '@/data/services';
 import { Header } from '@/components/organisms/Header';
-import { Footer } from '@/components/organisms/Footer';
+
 import { useGeoLocation } from '@/hooks/useGeoLocation';
 
 function LocatorContent() {
@@ -77,7 +77,7 @@ function LocatorContent() {
         <div className="min-h-screen bg-[#FDFBF7] text-[#4A4A4A]">
             {/* Header */}
             {/* Header / Hero */}
-            <div className="relative py-20 px-6 overflow-hidden bg-[#2A2A2A] text-white">
+            <div className="relative pt-40 pb-20 px-6 overflow-hidden bg-[#2A2A2A] text-white">
                 <div className="absolute inset-0 opacity-40">
                     <img
                         src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&q=80&w=2000"
@@ -174,16 +174,17 @@ function LocatorContent() {
                             <Link
                                 key={location.id}
                                 href={`/locations/${location.slug}`}
-                                className="group block bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500 border border-[#E5E5E5] hover:border-[#BFA078]/50"
+                                className="group flex flex-col h-full bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500 border border-[#E5E5E5] hover:border-[#BFA078]/50"
                             >
-                                <div className="relative h-48 overflow-hidden">
+                                <div className="relative h-48 overflow-hidden flex-shrink-0">
                                     <img
                                         src={location.images.hero}
                                         alt={location.name}
                                         className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                                     />
-                                    <div className="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors" />
-                                    <div className="absolute bottom-4 left-4 text-white flex items-center gap-1 text-xs font-bold uppercase tracking-widest">
+                                    <div className="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors z-10" />
+                                    <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-black/80 to-transparent z-10" />
+                                    <div className="absolute bottom-4 left-4 text-white flex items-center gap-1 text-xs font-bold uppercase tracking-widest z-20">
                                         <MapPin className="w-3 h-3" />
                                         <span>{location.address.city}, {location.address.state}</span>
                                         {(location as any).distance && (
@@ -193,21 +194,28 @@ function LocatorContent() {
                                         )}
                                     </div>
                                 </div>
-                                <div className="p-6">
-                                    <h3 className="font-serif text-xl text-[#2A2A2A] mb-2 group-hover:text-[#BFA078] transition-colors">{location.name}</h3>
+                                <div className="p-6 flex flex-col flex-grow">
+                                    <div className="flex justify-between items-start mb-2">
+                                        <h3 className="font-serif text-xl text-[#2A2A2A] group-hover:text-[#BFA078] transition-colors">{location.name}</h3>
+                                        {location.locationType === 'wellness-retreat' && (
+                                            <span className="text-[10px] font-bold uppercase tracking-wider bg-[#BFA078]/10 text-[#BFA078] px-2 py-1 rounded-full whitespace-nowrap ml-2">
+                                                Full Service
+                                            </span>
+                                        )}
+                                    </div>
                                     <p className="text-sm text-gray-500 mb-6 line-clamp-2">
                                         {location.address.street}, {location.address.city}
                                     </p>
 
-                                    <div className="flex flex-col gap-3">
+                                    <div className="mt-auto flex flex-col gap-3">
                                         <div className="flex items-center justify-between text-[#BFA078]">
                                             <span className="text-xs font-bold uppercase tracking-widest">View Details</span>
                                             <ArrowRight className="w-4 h-4 transform group-hover:translate-x-1 transition-transform" />
                                         </div>
                                         <Link
-                                            href={`/book/${location.zenoti_center_id}`}
+                                            href={`/locations/${location.slug}`}
                                             className="w-full bg-[#2A2A2A] text-white py-3 rounded-full text-center text-xs font-bold uppercase tracking-widest hover:bg-black transition-colors"
-                                            onClick={(e) => e.stopPropagation()}
+
                                         >
                                             Book Now
                                         </Link>
@@ -228,7 +236,7 @@ function LocatorContent() {
                     </div>
                 )}
             </div>
-            <Footer />
+
         </div>
     );
 }

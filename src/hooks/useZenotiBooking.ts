@@ -1,23 +1,22 @@
-import { useState, useMemo } from 'react';
+import { useState, useMemo, useEffect } from 'react';
+import { zenoti, ZenotiSlot } from '@/lib/zenoti';
 
 export interface TimeSlot {
     id: string;
-    time: string; // "2:00 PM"
+    time: string;
     date: Date;
     isAvailable: boolean;
-}
-
-export interface DayAvailability {
-    date: Date;
-    slots: TimeSlot[];
 }
 
 export const useZenotiBooking = (serviceId: string | null, centerId: string) => {
     const [selectedDate, setSelectedDate] = useState<Date>(new Date());
     const [selectedSlot, setSelectedSlot] = useState<TimeSlot | null>(null);
     const [providerPreference, setProviderPreference] = useState<'any' | 'specific'>('any');
+    const [slots, setSlots] = useState<TimeSlot[]>([]);
+    const [isLoading, setIsLoading] = useState(false);
 
     // MOCK: Generate next 14 days of availability
+    // In a real implementation, we might fetch "available days" from the API too.
     const calendarDays = useMemo(() => {
         const days: Date[] = [];
         const today = new Date();
@@ -29,68 +28,49 @@ export const useZenotiBooking = (serviceId: string | null, centerId: string) => 
         return days;
     }, []);
 
-    // MOCK: Generate slots for the selected date
-    const daySlots = useMemo(() => {
-        if (!selectedDate) return [];
+    // Fetch Slots when Date/Service/Center changes
+    useEffect(() => {
+        const fetchAvailability = async () => {
+            if (!serviceId) return;
 
-        const slots: TimeSlot[] = [];
-        // Generate pseudo-random availability based on date hash to keep it consistent but "varied"
-        const seed = selectedDate.getDate();
+            setIsLoading(true);
+            try {
+                const apiSlots = await zenoti.getSlots(centerId, serviceId, selectedDate);
 
-        const startHour = 9; // 9 AM
-        const endHour = 20; // 8 PM
+                // Transform API slots to internal structure
+                // API mock returns ISO strings for date, we need Date objects
+                const mappedSlots: TimeSlot[] = apiSlots.map((s, idx) => ({
+                    id: s.slotId || `slot-${idx}`,
+                    time: s.time,
+                    date: new Date(s.date),
+                    isAvailable: s.isAvailable
+                }));
 
-        for (let h = startHour; h < endHour; h++) {
-            // Create "on the hour" slot
-            const isAvailable = (h + seed) % 3 !== 0; // Random-ish unavailability
+                setSlots(mappedSlots);
+            } catch (err) {
+                console.error("Failed to load availability", err);
+                setSlots([]); // Clear or show error state
+            } finally {
+                setIsLoading(false);
+            }
+        };
 
-            const timeDate = new Date(selectedDate);
-            timeDate.setHours(h, 0, 0, 0);
-
-            slots.push({
-                id: `slot-${h}-00`,
-                time: timeDate.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' }),
-                date: timeDate,
-                isAvailable
-            });
-
-            // Create "half past" slot
-            const isHalfAvailable = (h + seed + 1) % 4 !== 0;
-            const timeHalfDate = new Date(selectedDate);
-            timeHalfDate.setHours(h, 30, 0, 0);
-
-            slots.push({
-                id: `slot-${h}-30`,
-                time: timeHalfDate.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' }),
-                date: timeHalfDate,
-                isAvailable: isHalfAvailable
-            });
-        }
-        return slots;
-    }, [selectedDate]);
-
+        fetchAvailability();
+    }, [selectedDate, serviceId, centerId]);
 
     const handleDateSelect = (date: Date) => {
         setSelectedDate(date);
-        setSelectedSlot(null); // Reset slot when date changes
+        setSelectedSlot(null);
     };
 
     const handleSlotSelect = (slot: TimeSlot) => {
         setSelectedSlot(slot);
     };
 
-    // Deep Link Construction
-    // Note: Zenoti Webstore Deep Linking is complex. 
-    // Usually: https://<domain>/webstoreNew/services/<centerId>?serviceId=<id>&date=...
-    // For this prototype, we'll construct a URL that *would* be the deep link.
     const checkoutUrl = useMemo(() => {
         if (!selectedSlot || !serviceId) return '#';
-
-        // Format date as YYYY-MM-DD
         const dateStr = selectedSlot.date.toISOString().split('T')[0];
-        // Format time as HH:mm
         const timeStr = selectedSlot.date.toLocaleTimeString([], { hour12: false, hour: '2-digit', minute: '2-digit' });
-
         return `/checkout?centerId=${centerId}&serviceId=${serviceId}&date=${dateStr}&time=${timeStr}`;
     }, [selectedSlot, serviceId, centerId]);
 
@@ -98,7 +78,8 @@ export const useZenotiBooking = (serviceId: string | null, centerId: string) => 
         selectedDate,
         selectedSlot,
         days: calendarDays,
-        slots: daySlots,
+        slots,
+        isLoading, // Exposed for UI loading states
         providerPreference,
         setProviderPreference,
         selectDate: handleDateSelect,

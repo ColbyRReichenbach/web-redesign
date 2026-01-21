@@ -1,12 +1,15 @@
 'use client';
 
-import React from 'react';
+import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Gift, MapPin, ArrowRight } from 'lucide-react';
 import Link from 'next/link';
-import { Footer } from '@/components/organisms/Footer';
+
+import { useCart } from '@/context/CartContext';
 
 export default function GiftCardsPage() {
+    const { addItem } = useCart();
+    const [selectedAmount, setSelectedAmount] = useState(100);
     return (
         <div className="min-h-screen bg-[#FDFBF7]">
             {/* Hero Section */}
@@ -67,18 +70,36 @@ export default function GiftCardsPage() {
                             </div>
 
                             <h3 className="text-3xl font-serif text-[#4A4A4A] mb-4">Digital Gift Card</h3>
-                            <p className="text-gray-500 mb-8 flex-grow leading-relaxed">
-                                Instantly deliver a moment of peace. Perfect for last-minute gestures or sending love from afar. Delivered directly to their inbox with your personal message.
+                            <p className="text-gray-500 mb-6 flex-grow leading-relaxed">
+                                Instantly deliver a moment of peace. Perfect for last-minute gestures or sending love from afar. Delivered directly to their inbox.
                             </p>
 
-                            <a
-                                href="https://massageheights.zenoti.com/webstoreNew/giftcards"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="inline-flex items-center gap-2 text-[#BFA078] font-bold tracking-widest text-sm uppercase group-hover:text-[#A88C66] transition-colors"
+                            {/* Amount Selector */}
+                            <div className="flex gap-2 mb-6">
+                                {[50, 100, 200].map((amount) => (
+                                    <button
+                                        key={amount}
+                                        onClick={() => setSelectedAmount(amount)}
+                                        className={`px-4 py-2 rounded-lg text-sm font-bold border transition-colors ${selectedAmount === amount ? 'bg-[#BFA078] text-white border-[#BFA078]' : 'bg-white text-gray-500 border-gray-200 hover:border-[#BFA078]'}`}
+                                    >
+                                        ${amount}
+                                    </button>
+                                ))}
+                            </div>
+
+                            <button
+                                onClick={() => {
+                                    addItem({
+                                        type: 'gift-card',
+                                        title: `$${selectedAmount} Digital Gift Card`,
+                                        price: selectedAmount,
+                                        data: { amount: selectedAmount }
+                                    });
+                                }}
+                                className="inline-flex items-center gap-2 text-[#BFA078] font-bold tracking-widest text-sm uppercase hover:text-[#A88C66] transition-colors"
                             >
-                                Send via Email <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-                            </a>
+                                Add to Cart <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                            </button>
                         </div>
                     </motion.div>
 
@@ -114,7 +135,7 @@ export default function GiftCardsPage() {
                 </div>
             </section>
 
-            <Footer />
+
         </div>
     );
 }

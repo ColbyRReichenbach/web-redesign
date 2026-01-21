@@ -3,11 +3,11 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence, Variants } from 'framer-motion';
 import { useRouter } from 'next/navigation';
+import Link from 'next/link';
 import { mockLocations } from '@/data/mockLocations';
 import {
     Menu, X, Compass, Wind, Sparkles,
-    MapPin, ArrowRight, Instagram,
-    Facebook, Mail, Phone
+    MapPin, ArrowRight
 } from 'lucide-react';
 
 const HeroLanding = () => {
@@ -130,9 +130,9 @@ const HeroLanding = () => {
                             <h3 className="text-[11px] uppercase tracking-[0.4em] mb-6 opacity-60">The Menu</h3>
                             <h2 className="text-4xl md:text-6xl font-serif italic text-[#2A2A2A]">Curated Therapies</h2>
                         </div>
-                        <button className="group flex items-center gap-3 text-[11px] uppercase tracking-[0.2em] hover:text-[#BFA078] transition-colors">
+                        <Link href="/services" className="group flex items-center gap-3 text-[11px] uppercase tracking-[0.2em] hover:text-[#BFA078] transition-colors">
                             Explore All Services <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-                        </button>
+                        </Link>
                     </div>
 
                     <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
@@ -186,36 +186,6 @@ const HeroLanding = () => {
                     </motion.div>
                 </div>
             </section>
-
-            {/* Footer */}
-            <footer id="contact" className="bg-[#FDFBF7] border-t border-[#EEE] py-20 px-6 text-[#4A4A4A]">
-                <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-16">
-                    <div className="md:col-span-2">
-                        <img
-                            src="https://www.heightswellnessretreat.com/images/brand/logo-combined-vertical.2506101156030.svg"
-                            alt="Footer Logo"
-                            className="h-16 mb-8 opacity-80"
-                        />
-                        <p className="max-w-sm mb-8 leading-relaxed opacity-70">
-                            Evolving the art of massage into a complete wellness retreat.
-                        </p>
-                        <div className="flex gap-6">
-                            <SocialIcon icon={<Instagram />} />
-                            <SocialIcon icon={<Facebook />} />
-                            <SocialIcon icon={<Mail />} />
-                        </div>
-                    </div>
-
-                    <div>
-                        <h4 className="text-[11px] uppercase tracking-[0.3em] font-bold mb-8 text-[#BFA078]">Contact</h4>
-                        <ul className="space-y-4 text-sm opacity-70">
-                            <li className="flex items-center gap-3"><MapPin className="w-4 h-4" /> San Antonio, TX (HQ)</li>
-                            <li className="flex items-center gap-3"><Phone className="w-4 h-4" /> (800) 555-0199</li>
-                            <li className="flex items-center gap-3"><Mail className="w-4 h-4" /> info@massageheights.com</li>
-                        </ul>
-                    </div>
-                </div>
-            </footer>
         </div>
     );
 };
@@ -255,12 +225,6 @@ const SanctuaryCard = ({ image, title, desc }: { image: string, title: string, d
             <p className="text-sm text-[#666]">{desc}</p>
         </div>
     </motion.div>
-);
-
-const SocialIcon = ({ icon }: { icon: any }) => (
-    <a href="#" className="w-10 h-10 rounded-full border border-[#EEE] flex items-center justify-center text-[#666] hover:bg-[#BFA078] hover:text-white hover:border-[#BFA078] transition-all duration-500">
-        {React.cloneElement(icon, { size: 18, strokeWidth: 1.5 })}
-    </a>
 );
 
 export default HeroLanding;

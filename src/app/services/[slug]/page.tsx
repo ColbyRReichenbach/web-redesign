@@ -7,6 +7,7 @@ import { services } from '@/data/services'; // Ensure this path is correct
 import { ArrowLeft, Check, Sparkles, Clock, Calendar } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { BookingModal } from '@/components/organisms/BookingModal';
+import { PricingModal } from '@/components/molecules/PricingModal';
 
 export default function ServiceDetailPage() {
     const params = useParams();
@@ -32,6 +33,7 @@ export default function ServiceDetailPage() {
     };
 
     const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
+    const [isPricingModalOpen, setIsPricingModalOpen] = useState(false);
 
     return (
         <div className={`min-h-screen ${theme.bg} ${theme.text} transition-colors duration-500`}>
@@ -87,7 +89,10 @@ export default function ServiceDetailPage() {
                         >
                             Book This Treatment
                         </button>
-                        <button className={`px-8 py-4 rounded-full text-sm font-bold tracking-widest uppercase border transition-colors ${isTouch ? 'border-[#4A4A4A] text-[#4A4A4A] hover:bg-[#4A4A4A] hover:text-white' : 'border-white text-white hover:bg-white hover:text-[#0F172A]'}`}>
+                        <button
+                            onClick={() => setIsPricingModalOpen(true)}
+                            className={`px-8 py-4 rounded-full text-sm font-bold tracking-widest uppercase border transition-colors ${isTouch ? 'border-[#4A4A4A] text-[#4A4A4A] hover:bg-[#4A4A4A] hover:text-white' : 'border-white text-white hover:bg-white hover:text-[#0F172A]'}`}
+                        >
                             View Pricing
                         </button>
                     </div>
@@ -98,35 +103,37 @@ export default function ServiceDetailPage() {
                     initial={{ opacity: 0, x: 20 }}
                     animate={{ opacity: 1, x: 0 }}
                     transition={{ duration: 0.6, delay: 0.2 }}
-                    className="relative"
+                    className="relative lg:h-[600px] w-full"
                 >
                     {/* Decorative Elements */}
-                    <div className={`absolute -inset-4 rounded-3xl opacity-20 blur-2xl ${isTouch ? 'bg-[#BFA078]' : 'bg-[#38BDF8]'}`} />
+                    <div className={`absolute -inset-4 rounded-[2.5rem] opacity-20 blur-2xl ${isTouch ? 'bg-[#BFA078]' : 'bg-[#38BDF8]'}`} />
 
-                    <div className={`relative aspect-[4/5] rounded-3xl overflow-hidden shadow-2xl ${theme.card} flex flex-col items-center justify-center p-12 text-center`}>
-                        {/* Icon Placeholder */}
-                        <div className={`w-24 h-24 mb-8 rounded-full flex items-center justify-center ${isTouch ? 'bg-[#FDFBF7] text-[#BFA078]' : 'bg-[#0F172A] text-[#38BDF8]'}`}>
-                            <Sparkles className="w-10 h-10" />
-                        </div>
+                    <div className={`relative h-full w-full rounded-[2rem] overflow-hidden shadow-2xl ${theme.card}`}>
+                        {/* Image */}
+                        <img
+                            src={service.image}
+                            alt={service.title}
+                            className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
+                        />
+                        <div className={`absolute inset-0 opacity-20 ${isTouch ? 'bg-[#BFA078] mix-blend-color' : 'bg-[#38BDF8] mix-blend-overlay'}`} />
 
-                        <h3 className={`text-2xl mb-4 ${theme.fontHead}`}>Experience {service.title}</h3>
-                        <p className="opacity-60 text-sm mb-8">
-                            {isTouch ? 'Prepare for deep relaxation and renewal.' : 'Advanced recovery technology.'}
-                        </p>
+                        {/* Overlay Detail Card */}
+                        <div className={`absolute bottom-8 left-8 right-8 p-6 rounded-2xl backdrop-blur-md border ${isTouch ? 'bg-white/80 border-white/40 shadow-lg shadow-[#BFA078]/10' : 'bg-[#0F172A]/80 border-white/10 shadow-lg shadow-[#38BDF8]/10'}`}>
+                            <h3 className={`text-xl mb-4 ${theme.fontHead} ${isTouch ? 'text-[#4A4A4A]' : 'text-white'}`}>Experience {service.title}</h3>
 
-                        {/* Mock Info Grid */}
-                        <div className={`w-full grid grid-cols-2 gap-4 text-left p-6 rounded-xl ${isTouch ? 'bg-[#FDFBF7]' : 'bg-[#0F172A]'}`}>
-                            <div>
-                                <div className="flex items-center gap-2 mb-1 opacity-50 text-xs uppercase tracking-wider">
-                                    <Clock className="w-3 h-3" /> Duration
+                            <div className="grid grid-cols-2 gap-4">
+                                <div>
+                                    <div className={`flex items-center gap-2 mb-1 text-[10px] uppercase tracking-wider font-bold ${isTouch ? 'text-[#BFA078]' : 'text-[#38BDF8]'}`}>
+                                        <Clock className="w-3 h-3" /> Duration
+                                    </div>
+                                    <div className={`font-medium ${isTouch ? 'text-[#4A4A4A]' : 'text-white'}`}>60 / 90 Min</div>
                                 </div>
-                                <div className="font-bold">60 / 90 Min</div>
-                            </div>
-                            <div>
-                                <div className="flex items-center gap-2 mb-1 opacity-50 text-xs uppercase tracking-wider">
-                                    <Calendar className="w-3 h-3" /> Availability
+                                <div>
+                                    <div className={`flex items-center gap-2 mb-1 text-[10px] uppercase tracking-wider font-bold ${isTouch ? 'text-[#BFA078]' : 'text-[#38BDF8]'}`}>
+                                        <Calendar className="w-3 h-3" /> Availability
+                                    </div>
+                                    <div className={`font-medium ${isTouch ? 'text-[#4A4A4A]' : 'text-white'}`}>Daily</div>
                                 </div>
-                                <div className="font-bold">Daily</div>
                             </div>
                         </div>
                     </div>
@@ -140,6 +147,13 @@ export default function ServiceDetailPage() {
                 onClose={() => setIsBookingModalOpen(false)}
                 service={service}
                 centerId="dcd7f20e-c6ab-412b-827f-0d3fd3b49fc9" // Defaulting to Mock Center ID
+            />
+
+            {/* Pricing Modal */}
+            <PricingModal
+                isOpen={isPricingModalOpen}
+                onClose={() => setIsPricingModalOpen(false)}
+                serviceTitle={service.title}
             />
         </div>
     );

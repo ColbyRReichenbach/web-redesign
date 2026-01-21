@@ -4,6 +4,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Check, Star, Sparkles, Heart } from 'lucide-react';
 import Link from 'next/link';
+import { useCart } from '@/context/CartContext';
 
 // Membership Data based on 'Truths' doc
 const MEMBERSHIP_TIERS = [
@@ -62,13 +63,14 @@ const MEMBERSHIP_TIERS = [
 ];
 
 import { Header } from '@/components/organisms/Header';
-import { Footer } from '@/components/organisms/Footer';
+
 
 export default function MembershipsPage() {
+    const { addItem } = useCart();
     return (
         <div className="min-h-screen bg-[#FDFBF7] text-[#4A4A4A]">
             {/* Hero Section */}
-            <div className="relative py-24 px-6 overflow-hidden">
+            <div className="relative pt-40 pb-24 px-6 overflow-hidden">
                 <div className="absolute inset-0 z-0">
                     <img
                         src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&fit=crop&q=80&w=2000"
@@ -132,9 +134,19 @@ export default function MembershipsPage() {
                             </div>
 
                             {/* Action */}
-                            <Link href="/locations" className={`w-full py-4 rounded-full font-bold text-center tracking-widest uppercase text-xs transition-transform transform active:scale-95 ${tier.button}`}>
-                                Choose {tier.name}
-                            </Link>
+                            <button
+                                onClick={() => {
+                                    addItem({
+                                        type: 'membership',
+                                        title: `${tier.name} Membership`,
+                                        price: tier.price,
+                                        data: tier
+                                    });
+                                }}
+                                className={`w-full py-4 rounded-full font-bold text-center tracking-widest uppercase text-xs transition-transform transform active:scale-95 ${tier.button}`}
+                            >
+                                Join {tier.name}
+                            </button>
                         </motion.div>
                     ))}
                 </div>
@@ -154,7 +166,7 @@ export default function MembershipsPage() {
                     </div>
                 </div>
             </div>
-            <Footer />
+
         </div>
     );
 }

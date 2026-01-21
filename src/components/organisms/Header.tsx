@@ -5,6 +5,11 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { Menu, X } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
+import { LocationSelector } from '@/components/molecules/LocationSelector';
+import { useLocation } from '@/context/LocationContext';
+import { useRouter } from 'next/navigation';
+import { useCart } from '@/context/CartContext';
+import { ShoppingBag } from 'lucide-react';
 
 export const Header: React.FC = () => {
     const pathname = usePathname();
@@ -40,6 +45,19 @@ export const Header: React.FC = () => {
         { label: 'Gift Cards', href: '/gift-cards' },
     ];
 
+    const { activeLocation } = useLocation();
+    const router = useRouter();
+    const { toggleCart, cart } = useCart();
+
+    const handleBookNow = () => {
+        if (activeLocation) {
+            router.push(`/locations/${activeLocation.slug}`);
+        } else {
+            router.push('/locations');
+        }
+        setIsMenuOpen(false);
+    };
+
     return (
         <>
             <nav className={`fixed top-0 w-full z-50 transition-all duration-500 px-6 md:px-12 py-4 ${!isTransparent ? 'bg-[#FDFBF7]/95 backdrop-blur-md shadow-sm' : 'bg-transparent py-6'}`}>
@@ -55,7 +73,7 @@ export const Header: React.FC = () => {
                     </Link>
 
                     {/* Desktop Nav */}
-                    <div className={`hidden md:flex items-center gap-10 text-[11px] uppercase tracking-[0.2em] font-medium ${textColor}`}>
+                    <div className={`hidden md:flex items-center gap-6 text-[11px] uppercase tracking-[0.2em] font-medium ${textColor}`}>
                         {navItems.map((item) => (
                             <Link
                                 key={item.label}
@@ -67,7 +85,22 @@ export const Header: React.FC = () => {
                             </Link>
                         ))}
 
+                        <LocationSelector />
+
                         <button
+                            onClick={() => toggleCart()}
+                            className={`relative p-2 hover:opacity-70 transition-opacity ${textColor}`}
+                        >
+                            <ShoppingBag className="w-5 h-5" />
+                            {cart.length > 0 && (
+                                <span className="absolute -top-1 -right-1 flex h-4 w-4 items-center justify-center rounded-full bg-[#BFA078] text-[10px] font-bold text-white">
+                                    {cart.length}
+                                </span>
+                            )}
+                        </button>
+
+                        <button
+                            onClick={handleBookNow}
                             className={`px-8 py-3 rounded-full transition-colors duration-500 text-[11px] font-bold uppercase tracking-[0.1em] ${buttonClass}`}
                         >
                             Book Now
@@ -100,7 +133,10 @@ export const Header: React.FC = () => {
                                 {item.label}
                             </Link>
                         ))}
-                        <button className="bg-[#BFA078] text-white px-12 py-4 rounded-full mt-4 font-bold uppercase tracking-widest text-xs">
+                        <button
+                            onClick={handleBookNow}
+                            className="bg-[#BFA078] text-white px-12 py-4 rounded-full mt-4 font-bold uppercase tracking-widest text-xs"
+                        >
                             Book Now
                         </button>
                     </motion.div>

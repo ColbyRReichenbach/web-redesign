@@ -9,6 +9,9 @@ import { services, Service, ServiceCategory } from '@/data/services';
 import ServiceModal from '@/components/molecules/ServiceModal';
 import { mockLocations, RetreatLocation } from '@/data/mockLocations';
 import { useZenotiAvailability } from '@/hooks/useZenotiAvailability';
+import { useLocation } from '@/context/LocationContext';
+
+import { BookingModal } from '@/components/organisms/BookingModal'; // Added import
 
 export default function LocationPage() {
     const params = useParams();
@@ -17,10 +20,24 @@ export default function LocationPage() {
     const location = mockLocations.find(loc => loc.slug === slug) as RetreatLocation;
     const { data: zenotiData, loading: zenotiLoading, error: zenotiError } = useZenotiAvailability(location?.zenoti_center_id || '');
     const [selectedService, setSelectedService] = useState<Service | null>(null);
+    const [bookingService, setBookingService] = useState<Service | null>(null); // State for booking
 
     if (!location) {
         return notFound();
     }
+
+    // Sync to global state so if they navigate away, this location remains active
+    const { setActiveLocation } = useLocation();
+    React.useEffect(() => {
+        if (location) {
+            setActiveLocation(location);
+        }
+    }, [location, setActiveLocation]);
+
+    const handleBookService = (service: Service) => {
+        setBookingService(service);
+        setSelectedService(null); // Close details modal if open
+    };
 
     return (
         <div className="min-h-screen bg-[#FDFBF7] text-[#4A4A4A]">
@@ -35,6 +52,16 @@ export default function LocationPage() {
                 </div>
                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
 
+                {/* Back Navigation */}
+                <div className="absolute top-28 left-6 md:left-12 z-20">
+                    <Link
+                        href="/locations"
+                        className="inline-flex items-center gap-2 text-white/80 hover:text-white transition-colors text-xs font-bold uppercase tracking-widest backdrop-blur-md bg-white/10 px-4 py-2 rounded-full border border-white/20 hover:bg-white/20"
+                    >
+                        <ArrowRight className="w-4 h-4 rotate-180" /> Back to Locations
+                    </Link>
+                </div>
+
                 <div className="absolute bottom-0 left-0 w-full p-6 md:p-12 text-white">
                     <div className="max-w-7xl mx-auto">
                         <motion.div
@@ -45,6 +72,11 @@ export default function LocationPage() {
                             <div className="flex items-center gap-2 text-[#BFA078] mb-4 uppercase tracking-widest text-xs font-bold">
                                 <MapPin className="w-4 h-4" />
                                 <span>{location.address.city}, {location.address.state}</span>
+                                {location.locationType === 'wellness-retreat' && (
+                                    <span className="ml-4 bg-[#BFA078] text-white px-2 py-0.5 rounded-full">
+                                        Full Service Retreat
+                                    </span>
+                                )}
                             </div>
                             <h1 className="text-4xl md:text-6xl font-serif italic mb-6">{location.name}</h1>
                             <div className="flex flex-col md:flex-row gap-6 md:items-center text-sm opacity-90">
@@ -87,9 +119,9 @@ export default function LocationPage() {
                         </div>
 
                         <div className="space-y-6">
-                            <ServiceCategoryGroup title="Massage Therapy" category="massage" location={location} onSelectService={setSelectedService} />
-                            <ServiceCategoryGroup title="Facial Therapy" category="facial" location={location} onSelectService={setSelectedService} />
-                            <ServiceCategoryGroup title="Wellness Tech" category="tech" location={location} onSelectService={setSelectedService} />
+                            <ServiceCategoryGroup title="Massage Therapy" category="massage" location={location} onSelectService={setSelectedService} onBookService={handleBookService} />
+                            <ServiceCategoryGroup title="Facial Therapy" category="facial" location={location} onSelectService={setSelectedService} onBookService={handleBookService} />
+                            <ServiceCategoryGroup title="Wellness Tech" category="tech" location={location} onSelectService={setSelectedService} onBookService={handleBookService} />
                         </div>
                     </div>
                 </div>
@@ -98,17 +130,20 @@ export default function LocationPage() {
                 <div className="lg:col-span-1">
                     <div className="sticky top-8 bg-[#2A2A2A] text-white p-8 rounded-2xl shadow-xl">
                         <h3 className="text-xl font-serif italic mb-2">Book Your Visit</h3>
-                        <p className="text-white/60 text-sm mb-8">Select a time to disconnect.</p>
+                        <p className="text-white/60 text-sm mb-8">Select a service to see availability.</p>
 
-                        <Link
-                            href={`/book/${location?.zenoti_center_id}`}
-                            className="block w-full bg-[#BFA078] hover:bg-[#A88C66] text-white py-4 rounded-full font-bold mb-4 transition-colors text-center"
+                        <button
+                            onClick={() => {
+                                const defaultService = services.find(s => s.slug === 'deep-tissue-massage');
+                                if (defaultService) handleBookService(defaultService);
+                            }}
+                            className="block w-full bg-[#BFA078] hover:bg-[#A88C66] text-white py-4 rounded-full font-bold mb-4 transition-colors text-center uppercase tracking-widest text-xs"
                         >
                             Book Appointment
-                        </Link>
-                        <button className="w-full border border-white/20 hover:border-white/40 text-white py-4 rounded-full font-bold transition-colors">
-                            Buy Gift Card
                         </button>
+                        <Link href="/gift-cards" className="block w-full border border-white/20 hover:border-white/40 text-white py-4 rounded-full font-bold transition-colors text-center uppercase tracking-widest text-xs">
+                            Buy Gift Card
+                        </Link>
 
                         <div className="mt-8 pt-8 border-t border-white/10 text-center">
                             <p className="text-xs uppercase tracking-widest opacity-50 mb-2">Hours Today</p>
@@ -126,18 +161,35 @@ export default function LocationPage() {
                 service={selectedService}
                 locationSlug={slug}
                 isAvailableAtLocation={location?.availableServiceIds.includes(selectedService?.id || '')}
+                onBook={() => selectedService && handleBookService(selectedService)}
+            />
+
+            {/* Booking Modal */}
+            <BookingModal
+                isOpen={!!bookingService}
+                onClose={() => setBookingService(null)}
+                service={bookingService}
+                centerId={location.zenoti_center_id}
             />
         </div>
     );
 }
 
-function ServiceCategoryGroup({ title, category, location, onSelectService }: {
+function ServiceCategoryGroup({ title, category, location, onSelectService, onBookService }: {
     title: string,
     category: ServiceCategory,
     location: RetreatLocation,
-    onSelectService: (s: Service) => void
+    onSelectService: (s: Service) => void,
+    onBookService: (s: Service) => void
 }) {
-    const categoryServices = services.filter(s => s.category === category);
+    // Filter services that match the category AND are available at this location
+    const categoryServices = services.filter(s =>
+        s.category === category &&
+        location.availableServiceIds.includes(s.id)
+    );
+
+    // Hide entire category if no services available
+    if (categoryServices.length === 0) return null;
 
     return (
         <div className="bg-white rounded-xl overflow-hidden border border-[#E5E5E5]">
@@ -146,14 +198,14 @@ function ServiceCategoryGroup({ title, category, location, onSelectService }: {
             </div>
             <div className="divide-y divide-[#E5E5E5]">
                 {categoryServices.map((service) => (
-                    <ServiceItem key={service.id} service={service} location={location} onSelect={() => onSelectService(service)} />
+                    <ServiceItem key={service.id} service={service} location={location} onSelect={() => onSelectService(service)} onBook={() => onBookService(service)} />
                 ))}
             </div>
         </div>
     );
 }
 
-function ServiceItem({ service, location, onSelect }: { service: Service, location: RetreatLocation, onSelect: () => void }) {
+function ServiceItem({ service, location, onSelect, onBook }: { service: Service, location: RetreatLocation, onSelect: () => void, onBook: () => void }) {
     const [isOpen, setIsOpen] = useState(false);
 
     return (
@@ -190,12 +242,12 @@ function ServiceItem({ service, location, onSelect }: { service: Service, locati
                                 >
                                     Learn More
                                 </button>
-                                <Link
-                                    href={`/book/${location?.zenoti_center_id}?service=${service.id}`}
+                                <button
+                                    onClick={onBook}
                                     className="text-xs font-bold uppercase tracking-widest text-[#4A4A4A] hover:underline"
                                 >
                                     Book Now
-                                </Link>
+                                </button>
                             </div>
                         </div>
                     </motion.div>
