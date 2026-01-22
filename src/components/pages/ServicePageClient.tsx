@@ -34,7 +34,8 @@ export default function ServicePageClient({ slug }: { slug: string }) {
 
     return (
         <div className={`min-h-screen ${theme.bg} ${theme.text} transition-colors duration-500`}>
-            <nav className="absolute w-full z-[40] top-28 px-6 py-4 flex justify-between items-center bg-transparent">
+            {/* Back Button Nav - In Flow */}
+            <nav className="pt-32 pb-4 px-6 max-w-6xl mx-auto flex justify-between items-center bg-transparent">
                 <Link
                     href="/services"
                     className={`group flex items-center gap-2 text-sm font-bold tracking-widest uppercase transition-opacity hover:opacity-70 ${isTouch ? 'text-[#4A4A4A]' : 'text-white'}`}
@@ -44,7 +45,7 @@ export default function ServicePageClient({ slug }: { slug: string }) {
                 </Link>
             </nav>
 
-            <main className="pt-32 pb-20 px-6 max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <main className="pt-4 pb-20 px-6 max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
                 <motion.div
                     initial={{ opacity: 0, x: -20 }}
                     animate={{ opacity: 1, x: 0 }}
