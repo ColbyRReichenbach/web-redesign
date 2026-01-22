@@ -22,8 +22,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Zenoti Webstore Clone",
-  description: "Clone of Massage Heights Zenoti Webstore",
+  title: "Heights Wellness - Redesign",
+  description: "Redesign of Heights Wellness Retreat",
   icons: {
     icon: 'https://www.massageheights.com/favicon.ico',
   },
