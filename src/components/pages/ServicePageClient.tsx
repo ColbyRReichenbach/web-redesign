@@ -3,6 +3,7 @@
 import React, { useState } from 'react';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
+import Image from 'next/image';
 import { services } from '@/data/services';
 import { ArrowLeft, Check, Clock, Calendar } from 'lucide-react';
 import { motion } from 'framer-motion';
@@ -13,7 +14,7 @@ export default function ServicePageClient({ slug }: { slug: string }) {
     const service = services.find((s) => s.slug === slug);
 
     if (!service) {
-        notFound();
+        return notFound();
     }
 
     const isTouch = service.aesthetic === 'warm';
@@ -94,10 +95,11 @@ export default function ServicePageClient({ slug }: { slug: string }) {
                 >
                     <div className={`absolute -inset-4 rounded-[2.5rem] opacity-20 blur-2xl ${isTouch ? 'bg-[#BFA078]' : 'bg-[#38BDF8]'}`} />
                     <div className={`relative h-full w-full rounded-[2rem] overflow-hidden shadow-2xl ${theme.card}`}>
-                        <img
+                        <Image
                             src={service.image}
                             alt={service.title}
-                            className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
+                            fill
+                            className="object-cover transition-transform duration-700 hover:scale-105"
                         />
                         <div className={`absolute inset-0 opacity-20 ${isTouch ? 'bg-[#BFA078] mix-blend-color' : 'bg-[#38BDF8] mix-blend-overlay'}`} />
                         <div className={`absolute bottom-8 left-8 right-8 p-6 rounded-2xl backdrop-blur-md border ${isTouch ? 'bg-white/80 border-white/40 shadow-lg shadow-[#BFA078]/10' : 'bg-[#0F172A]/80 border-white/10 shadow-lg shadow-[#38BDF8]/10'}`}>

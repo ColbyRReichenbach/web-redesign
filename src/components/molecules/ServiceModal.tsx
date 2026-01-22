@@ -4,6 +4,7 @@ import React from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { X, Check, Sparkles, Clock, Calendar } from 'lucide-react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { Service } from '@/data/services';
 
 interface ServiceModalProps {
@@ -124,10 +125,11 @@ export default function ServiceModal({ isOpen, onClose, service, locationSlug, i
                                 <div className={`relative h-64 lg:h-auto order-1 lg:order-2 overflow-hidden ${isTouch ? 'bg-stone-50' : 'bg-[#1E293B]'}`}>
                                     {/* Image with overlay */}
                                     <div className="absolute inset-0">
-                                        <img
+                                        <Image
                                             src={service.image}
                                             alt={service.title}
-                                            className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
+                                            fill
+                                            className="object-cover transition-transform duration-700 hover:scale-105"
                                         />
                                         <div className={`absolute inset-0 opacity-20 ${isTouch ? 'bg-[#BFA078] mix-blend-color' : 'bg-[#38BDF8] mix-blend-overlay'}`} />
                                     </div>
